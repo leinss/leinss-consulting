@@ -12,7 +12,7 @@ alternateSlug: "meeting-protokoll-automatisieren"
 
 > **Short answer:** A meeting-minutes workflow takes your audio recording, transcribes it with Whisper, and has Claude turn the transcript into a structured summary with decisions and action items. It then emails everyone automatically. It replaces the note-writing, formatting and distribution that follows a meeting, which is where the time goes.
 
-> **What this is:** the workflow, written up so you can judge the engineering, with the n8n JSON to download and import. The widget on the [demos page](/en/projects/) runs a variant of it: speech recognition with whisper.cpp on the server I run, the summary from Kimi, and the minutes come back on the page instead of by email. It transcribes the first three minutes of a recording.
+> **What this is:** the workflow, written up so you can judge the engineering, with the n8n JSON to download and import. The widget further down this page runs a variant of it: speech recognition with whisper.cpp on the server I run, the summary from Kimi, and the minutes come back on the page instead of by email. It transcribes the first three minutes of a recording.
 
 Say a 1-hour meeting leaves 20 to 30 minutes of follow-up work: writing the notes, formatting them, sending them to all attendees, logging action items in the project manager. Who does all that? Usually the person who already has too much on their plate.
 

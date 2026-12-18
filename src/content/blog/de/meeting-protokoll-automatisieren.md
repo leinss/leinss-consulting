@@ -12,7 +12,7 @@ alternateSlug: "meeting-minutes-automation"
 
 > **Kurz gesagt:** Ein Protokoll-Workflow nimmt Ihre Audioaufnahme, transkribiert sie mit Whisper und lässt Claude daraus eine strukturierte Zusammenfassung mit Entscheidungen und Aufgaben machen. Anschließend geht sie automatisch per E-Mail an alle. Er ersetzt das Schreiben, Formatieren und Verteilen nach dem Meeting, und genau dort geht die Zeit hin.
 
-> **Was das hier ist:** der Workflow, so aufgeschrieben, dass Sie die Technik beurteilen können, mit der n8n-JSON zum Herunterladen und Importieren. Das Widget auf der [Demo-Seite](/de/projekte/) führt eine Variante davon aus: Spracherkennung mit whisper.cpp auf dem Server, den ich betreibe, die Zusammenfassung von Kimi, und das Protokoll kommt auf der Seite zurück statt per E-Mail. Es transkribiert die ersten drei Minuten einer Aufnahme.
+> **Was das hier ist:** der Workflow, so aufgeschrieben, dass Sie die Technik beurteilen können, mit der n8n-JSON zum Herunterladen und Importieren. Das Widget weiter unten auf dieser Seite führt eine Variante davon aus: Spracherkennung mit whisper.cpp auf dem Server, den ich betreibe, die Zusammenfassung von Kimi, und das Protokoll kommt auf der Seite zurück statt per E-Mail. Es transkribiert die ersten drei Minuten einer Aufnahme.
 
 Nehmen wir an, ein 1-stündiges Meeting hinterlässt 20 bis 30 Minuten Nacharbeit: Protokoll schreiben, formatieren, an alle Teilnehmer schicken, Aufgaben in den Projektmanager eintragen. Wer macht das? Meistens die Person, die sowieso schon zu viel zu tun hat.
 
