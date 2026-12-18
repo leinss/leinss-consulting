@@ -63,11 +63,11 @@ const t = {
   transcriptWords: isDE ? 'Wörter im Transkript' : 'Words in transcript',
   noActions: isDE ? 'Keine Aufgaben erkannt.' : 'No action items detected.',
   privacy: isDE
-    ? '🔒 Ihre Audiodatei wird für die Transkription verarbeitet und danach nicht gespeichert.'
-    : '🔒 Your audio file is processed for transcription and not stored afterward.',
+    ? 'Ihre Aufnahme geht an meine n8n-Instanz, der Text daraus an den KI-Anbieter Kimi (Moonshot AI). n8n bewahrt jeden Lauf bis zu 14 Tage auf. Bitte laden Sie nichts Vertrauliches hoch.'
+    : 'Your recording goes to my n8n instance, and the text from it to the AI model provider Kimi (Moonshot AI). n8n keeps each run for up to 14 days. Please do not upload anything confidential.',
   selfHosted: isDE
-    ? '⚙️ Kein Mock-up: Ihre Audiodatei läuft durch selbst gehostetes n8n auf Infrastruktur in der EU, die ich selbst betreibe, nicht durch einen gemieteten Cloud-Dienst.'
-    : '⚙️ Not a mock-up: your audio file runs through self-hosted n8n on infrastructure I host and control in the EU, not a rented cloud service.',
+    ? 'Ihre Aufnahme läuft durch n8n auf einem gemieteten Server, den ich selbst betreibe. Die Spracherkennung läuft dort noch nicht, deshalb zeigt die Demo derzeit ein Beispielprotokoll.'
+    : 'Your recording runs through n8n on a server I rent and run myself. Speech recognition is not running there yet, so the demo currently shows a sample summary.',
   fileTooLarge: isDE ? 'Datei zu groß. Maximal 25 MB.' : 'File too large. Maximum 25 MB.',
   errorGeneric: isDE ? 'Verarbeitung fehlgeschlagen. Bitte erneut versuchen.' : 'Processing failed. Please try again.',
   rateLimited: isDE

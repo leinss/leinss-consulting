@@ -1,5 +1,6 @@
 ---
 import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
 import config from '../assets/config.ts';
 import i18n from '../assets/i18n.json';
 import { BsCheckCircleFill, BsArrowRight, BsArrowLeft } from 'react-icons/bs';
@@ -36,6 +37,59 @@ const heroImage = pillarImages[pillar];
 // Get alternate language slug for language switcher
 const alternateSlug = i18n[lang === 'en' ? 'de' : 'en'].services[pillar].slug;
 const alternateBasePath = lang === 'en' ? '/de' : '/en';
+
+// Live demos that show this pillar's kind of work. Each demo widget sits in a
+// blog post; the anchor is the id of the widget's root element in that post.
+type DemoKey = 'invoice' | 'lead' | 'excel' | 'faq';
+const demoWiring: Record<DemoKey, { slug: Record<'en' | 'de', string>; anchor: string }> = {
+  invoice: {
+    slug: { en: 'automating-invoice-processing', de: 'rechnungsverarbeitung-automatisieren' },
+    anchor: 'invoice-demo',
+  },
+  lead: {
+    slug: { en: 'automating-communication', de: 'kommunikation-automatisieren-menschlich-bleiben' },
+    anchor: 'blitz-demo',
+  },
+  excel: {
+    slug: { en: 'from-spreadsheets-to-systems', de: 'von-tabellen-zu-systemen' },
+    anchor: 'excel-demo',
+  },
+  faq: {
+    slug: { en: 'faq-automation-ai-support', de: 'faq-assistent-ki-support' },
+    anchor: 'faq-demo',
+  },
+};
+const pillarDemos: Record<Props['pillar'], DemoKey[]> = {
+  crm: ['lead'],
+  documents: ['invoice', 'excel'],
+  communication: ['lead', 'faq'],
+  integrations: [],
+};
+const tLive = i18n[lang].services.live;
+const tProjects = i18n[lang].portfolio.projects as Record<DemoKey, { title: string; tagline: string }>;
+const demoCards = pillarDemos[pillar].map((key) => ({
+  title: tProjects[key].title,
+  text: tProjects[key].tagline,
+  href: `${basePath}/blog/${demoWiring[key].slug[lang]}/#${demoWiring[key].anchor}`,
+}));
+
+// A pillar without a public demo shows the real client work instead.
+const caseCards =
+  demoCards.length > 0
+    ? []
+    : (
+        await getCollection(
+          'blog',
+          ({ data }) => data.lang === lang && !data.draft && data.category === 'case-study',
+        )
+      ).map((post) => ({
+        title: post.data.title,
+        text: post.data.description,
+        href: `${basePath}/blog/${post.id.replace(/^(en|de)\//, '')}/`,
+      }));
+
+const hasDemos = demoCards.length > 0;
+const liveCards = hasDemos ? demoCards : caseCards;
 
 // BreadcrumbList: Home > Services > this pillar
 const nav = i18n[lang].header;
@@ -110,6 +164,37 @@ const crumbs = breadcrumbSchema([
         {t.solution_text}
       </p>
     </div>
+
+    <!-- Live demos, or real client work where no public demo exists -->
+    {liveCards.length > 0 && (
+      <div class="max-w-3xl mx-auto mt-16 pt-16 border-t border-secondary-200 dark:border-secondary-800">
+        <h2 class="text-3xl font-bold text-secondary-900 dark:text-white mb-4 reveal">
+          {hasDemos ? tLive.title : tLive.case_title}
+        </h2>
+        <p class="text-lg text-secondary-700 dark:text-secondary-300 leading-relaxed mb-8 reveal">
+          {hasDemos ? tLive.text : tLive.case_text}
+        </p>
+        <div class={`grid gap-6 reveal-stagger ${liveCards.length > 1 ? 'md:grid-cols-2' : ''}`}>
+          {liveCards.map((card) => (
+            <a
+              href={card.href}
+              class="group flex flex-col p-6 bg-primary-50 dark:bg-primary-900/20 rounded-lg border border-primary-100 dark:border-primary-800 hover:border-primary-300 dark:hover:border-primary-600 transition-colors"
+            >
+              <h3 class="text-xl font-bold text-secondary-900 dark:text-white mb-2">
+                {card.title}
+              </h3>
+              <p class="text-secondary-700 dark:text-secondary-300 mb-4 leading-relaxed">
+                {card.text}
+              </p>
+              <span class="mt-auto inline-flex items-center gap-2 text-primary-700 dark:text-primary-400 font-medium">
+                {hasDemos ? tLive.link : tLive.case_link}
+                <BsArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    )}
 
     <!-- Engineering depth cross-link -->
     <div class="max-w-3xl mx-auto mt-16 pt-16 border-t border-secondary-200 dark:border-secondary-800 reveal">
