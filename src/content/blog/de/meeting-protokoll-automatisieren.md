@@ -1,6 +1,6 @@
 ---
 title: "Nie wieder Meeting-Protokolle schreiben: KI-Automatisierung für Besprechungen"
-description: "Ein 1-stündiges Meeting produziert 20 Minuten Nacharbeit: Protokoll schreiben, verteilen, nachfassen. Mit n8n, Whisper und Claude erledigt ein Workflow das, solange das Meeting noch frisch ist."
+description: "Die Nacharbeit nach einem Meeting (Protokoll schreiben, verteilen, nachfassen) summiert sich. Mit n8n, Whisper und Claude erledigt ein Workflow das, solange das Meeting noch frisch ist."
 pubDate: 2026-05-06
 category: automation
 tags: ["meeting", "protokoll", "transkription", "n8n", "ki", "whisper"]
@@ -14,7 +14,7 @@ alternateSlug: "meeting-minutes-automation"
 
 > **Was das hier ist:** der Workflow, so aufgeschrieben, dass Sie die Technik beurteilen können, mit der n8n-JSON zum Herunterladen und Importieren. Das Widget auf der [Demo-Seite](/de/projekte/) transkribiert derzeit **nicht**: Es braucht einen Transkriptionsdienst, der auf der Maschine mit den Demos nicht läuft, und gibt stattdessen eine Beispiel-Zusammenfassung zurück. Die übrigen Demos laufen. Das sage ich Ihnen lieber, als dass Sie es beim Hochladen einer Datei merken.
 
-Ein 1-stündiges Meeting produziert 20-30 Minuten Nacharbeit: Protokoll schreiben, formatieren, an alle Teilnehmer schicken, Aufgaben in den Projektmanager eintragen. Wer macht das? Meistens die Person, die sowieso schon zu viel zu tun hat.
+Nehmen wir an, ein 1-stündiges Meeting hinterlässt 20 bis 30 Minuten Nacharbeit: Protokoll schreiben, formatieren, an alle Teilnehmer schicken, Aufgaben in den Projektmanager eintragen. Wer macht das? Meistens die Person, die sowieso schon zu viel zu tun hat.
 
 Und was passiert 48 Stunden später? Keiner hat das Protokoll gelesen. Die Aufgaben liegen unbearbeitet. Beim nächsten Meeting wiederholt sich alles.
 
@@ -161,7 +161,7 @@ Bei 10 Stunden Meeting-Audio pro Woche sind es zwei Posten plus ein Server, den 
 | Claude API | Pro Zusammenfassung, abhängig von der Transkriptlänge: ein 60-Minuten-Meeting sind einige tausend Token hinein, einige hundert hinaus |
 | n8n (self-hosted) | 0 € über den Server hinaus |
 
-Euro-Beträge stehen dort bewusst nicht. Beide Anbieter haben ihre Preise seit dem Bau dieses Workflows mehr als einmal geändert, und eine veraltete Zahl, die den Fall schönt, ist schlechter als keine.
+Euro-Beträge stehen dort bewusst nicht. Preise ändern sich, und eine veraltete Zahl, die den Fall schönt, ist schlechter als keine.
 
 ## Laden Sie den Workflow herunter
 

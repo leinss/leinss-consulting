@@ -25,9 +25,9 @@
       "subline": "Less manual work. More time for what matters.",
       "headline_start": "Automation your business owns",
       "headline_end": "engineered, documented, handed to your team.",
-      "intro_text": "The fast start is proven tools: n8n, AI, clean integrations. The lasting result is a custom-tailored system built around your processes, owned by you and run on your own infrastructure, engineered by someone who knows every layer of the stack.\n\nNot off-the-shelf low-code you rent and can't change: durable, bespoke automation with a clear payback, documented and handed to your team. No black boxes, no vendor lock-in.",
+      "intro_text": "The fast start is proven tools: n8n, AI, clean integrations. The lasting result is a custom-tailored system built around your processes, owned by you and run on your own infrastructure, engineered by someone who knows every layer of the stack.\n\nNot off-the-shelf low-code you rent and can't change: durable, bespoke automation, documented and handed to your team. No black boxes, no vendor lock-in.",
       "point_1_start": "CRM & Sales",
-      "point_1_end": "Automate lead management, follow-ups, and deal progression. Never miss an opportunity again.",
+      "point_1_end": "Automate lead management, follow-ups, and deal progression. Follow-ups go out on schedule.",
       "point_2_start": "Document Workflows",
       "point_2_end": "Process invoices, generate reports, and sync data automatically between your systems.",
       "point_3_start": "Smart Integrations",
@@ -52,19 +52,19 @@
       "problem_4_headline": "Tools that don't talk to each other?",
       "problem_4_text": "Is your team switching between 5+ apps daily? Does syncing data require manual exports and imports? Are errors common?",
       "solution_headline": "What if you could...",
-      "solution_subline": "...automate the repetitive work? We build automation solutions that save time, reduce errors, and let your team focus on high-value work.",
+      "solution_subline": "...automate the repetitive work? I build automation that saves time, reduces errors, and lets your team focus on high-value work.",
       "solution_footer": "Let's find out together which processes in your business are ready for automation.",
       "solution_1_headline": "automate your sales pipeline?",
       "solution_1_text": "Automatically score leads, assign them to the right people, and trigger follow-up sequences. CRM updates itself, deals move forward, and your team focuses on closing.",
       "solution_2_headline": "process documents automatically?",
-      "solution_2_text": "Extract data from invoices, contracts, and forms. Route them for approval. Sync to your accounting system. What took hours now takes seconds.",
+      "solution_2_text": "Extract data from invoices, contracts, and forms. Route them for approval. Sync to your accounting system.",
       "solution_3_headline": "put customer communication on autopilot?",
       "solution_3_text": "Automated onboarding sequences, appointment reminders, support ticket routing. The right message reaches the right person at the right time.",
       "solution_4_headline": "connect all your tools?",
       "solution_4_text": "Build real-time data sync between your CRM, ERP, shop system, and spreadsheets. One source of truth. No more manual exports."
     },
     "solution_details": {
-      "intro_1": "You have the vision: we build the automation.",
+      "intro_1": "You have the vision: I build the automation.",
       "intro_2": "I help businesses design and build automation systems they own and control, from CRM workflows to custom multi-tool integrations. Systems that actually work, and keep working.",
       "solution_1_headline": "CRM & Sales Automation",
       "solution_1_text": "Automate lead scoring, assignment, and nurturing. Build sequences that follow up automatically. Track deals without manual data entry. Your sales team sells more, reports less.",
@@ -77,7 +77,6 @@
       "outro_question": "Why work with me?",
       "outro_bullets": [
         "I focus on ROI: every automation should pay for itself in saved time or reduced errors.",
-        "Solutions that grow with you: built to handle 10x your current volume.",
         "You stay in control: I train your team and document everything.",
         "No vendor lock-in. I use open standards and tools you can manage yourself."
       ],
@@ -94,31 +93,31 @@
         "Workflow automation, self-hosted n8n"
       ],
       "mission_title": "Mission",
-      "mission_statement": "I don't think a business should spend its week on work a computer does better.\n\nSo I help mid-sized companies find the automations worth building, then build them properly. Not clicked together in a low-code tool, but engineered to be owned: they run on your infrastructure and stay maintainable by your own people.\n\nEvery automation has a clear payback. No black boxes, no dependency on me.",
+      "mission_statement": "I don't think a business should spend its week on work a computer does better.\n\nSo I help mid-sized companies find the automations worth building, then build them properly. Not clicked together in a low-code tool, but engineered to be owned: they run on your infrastructure and stay maintainable by your own people.\n\nBefore I build, we work out whether it pays for itself. No black boxes, no dependency on me.",
       "career_title": "Experience",
       "career": "I build software and then run it. That second half is the part most automation never survives.\n\nToday I run the backend and the full production infrastructure behind a public payment protocol: databases with automated failover, monitoring, and deploys across staging and production. Seven services, 99.99% uptime, published on a public status page.\n\nBefore that: full-stack product work, event-driven data architecture at Fraunhofer, and AI features shipped into production rather than parked as demos. That is the same skill your automation needs. It has to hold up on a Tuesday morning when nobody is watching it.\n\nSince 2018 that has run from mobile apps through full-stack products and event-driven data engineering to backend and infrastructure, at a research institute, two SaaS companies, a blockchain infrastructure company, and a startup I co-founded. I mentored four junior developers along the way.\n\nSome of it is public, so you do not have to take my word for it. My work at EthGlobal Paris took four awards, among them Best ERC-4337 from the Ethereum Foundation and second place from MakerDAO. An Android keyboard I wrote is released as open source, with signed updates served from its own package repository.",
       "career_link": "The full record on leinss.xyz",
       "background_title": "Approach",
-      "background": "I grew up in the Stuttgart region, the heart of German manufacturing and the Mittelstand, so I know the pressure these companies are under.\n\nThey need to digitize and automate, but can't justify enterprise consultants or year-long rollouts.\n\nLow-code tools are a fast way to start, and I use them where they fit. But durable, adaptable automation that grows with you takes real engineering: the full-stack kind, not a freelancer wiring up someone else's SaaS. That's what I bring to businesses ready to grow without a dedicated IT team.\n\nIn practice engagements start narrow and grow. One current client came for a single integration between two systems that would not talk to each other. It now runs a production storefront, the back-office application the team manages products in, an events site, and the integration into a supply-chain system I do not own. Same person across all of it, so nothing falls between the contractors."
+      "background": "I grew up in the Stuttgart region, the heart of German manufacturing and the Mittelstand, so I know the pressure these companies are under.\n\nThey need to digitize and automate, but can't justify enterprise consultants or year-long rollouts.\n\nLow-code tools are a fast way to start, and I use them where they fit. But durable, adaptable automation that grows with you takes real engineering: the full-stack kind, not a freelancer wiring up someone else's SaaS. That's what I bring to businesses ready to grow without a dedicated IT team.\n\nFor one client I built a production storefront, the back-office application their team manages products in, an events site, and the integration into a supply-chain system owned by someone else. One person across all of it, so nothing fell between contractors."
     },
     "faq": {
       "tag": "FAQ",
       "title": "Frequently Asked Questions",
       "subtitle": "Answers to common questions about business automation.",
       "q_1": "How do I know if I need automation?",
-      "a_1": "You're ready for automation if:\n\n* Someone on your team does the same task more than 5x per week\n* You're copying data between systems manually\n* Errors from manual work are costing you money or reputation\n* Growth is blocked because processes don't scale\n\nIf you recognize two or more of these, automation will likely pay for itself within months.",
+      "a_1": "You're ready for automation if:\n\n* Someone on your team does the same task more than 5x per week\n* You're copying data between systems manually\n* Errors from manual work are costing you money or reputation\n* Growth is blocked because processes don't scale\n\nIf you recognize two or more of these, it is worth a closer look.",
       "q_2": "What exactly do you offer?",
       "a_2": "I offer consulting and implementation for business automation. This includes:\n\n* Process analysis and automation roadmapping\n* Workflow automation (CRM, sales, operations)\n* Document processing and data pipeline setup\n* System integration and API development",
       "q_3": "What tools do you work with?",
       "a_3": "I start with whatever gets you value fastest, often a low-code platform like n8n for simpler workflows. But I'm a full-stack engineer, not a low-code-only freelancer, so when a workflow needs to be durable, adaptable, or owned outright, I build it in real code:\n\n* Low-code (n8n) for a fast, simple start\n* Custom development for anything complex or long-lived\n* Usually a hybrid: the easy parts fast, the important parts engineered to last",
       "q_4": "How long does implementation take?",
-      "a_4": "It depends on complexity:\n\n* Simple automations: 1-2 weeks\n* CRM workflow overhauls: 4-8 weeks\n* Multi-system integrations: 2-3 months\n\nWe start with quick wins and build from there.",
+      "a_4": "It depends on scope. The fixed packages:\n\n* Infrastructure audit: about 1 week\n* AI feature sprint: 2 weeks\n* MVP build: 4 weeks\n\nLarger work gets its own timeline with the written quote. We start with quick wins and build from there.",
       "q_5": "Do we need technical expertise in-house?",
       "a_5": "No. I design solutions your team can understand and manage. Every project includes training and documentation. For ongoing maintenance, I offer support packages or can train your IT team.",
       "q_6": "What ROI can we expect?",
-      "a_6": "Real examples from recent projects:\n\n* Invoice processing: 4 hours/week → 15 minutes (automated extraction + routing)\n* Lead follow-up: Response time from 6 hours → under 5 minutes\n* Monthly reporting: 2 days manual work → auto-generated overnight\n* Data sync errors: From ~20/month → zero\n\nMost automations pay for themselves within 3-6 months. We calculate your specific ROI before starting.",
+      "a_6": "I don't quote savings before I have seen your process. On the free call we estimate how many hours the process takes today and how much of it can be automated. The audit puts that estimate in writing before you commit to a build.",
       "q_7": "What about data security?",
-      "a_7": "All implementations follow GDPR requirements. Data stays in your systems or approved EU/German providers. I don't require access to production data for development: we work with test data and strict access controls.",
+      "a_7": "Where your data goes is decided with you before the build: your own systems, a provider you approve, or a local model when nothing may leave the building. I don't require access to production data for development: we work with test data and strict access controls.",
       "q_8": "What does it cost?",
       "a_8": "I work three ways, and you know the price before any work starts:\n\n* Automation audit + roadmap, a fixed price; you keep the prioritized plan even if we stop there\n* Implementation, quoted per project, scoped so it pays for itself in saved time or fewer errors\n* Ongoing support: a monthly retainer, only if you want one\n\nEvery engagement opens with a free call and a written quote. No hourly surprises.",
       "q_9": "Can you integrate with our existing systems?",
@@ -128,7 +127,7 @@
       "q_11": "How do we get started?",
       "a_11": "Book a free 20-minute call. Here's what happens:\n\n1. You describe one process that's eating up time\n2. I'll tell you if it's automatable and roughly how\n3. If there's a fit, I'll send a concrete proposal within 48h\n\nNo pitch deck, no sales pressure. Just a direct conversation about whether automation makes sense for you.",
       "q_12": "Why work with a solo consultant instead of an agency?",
-      "a_12": "Agencies have overhead, account managers, and juniors doing the actual work. With me:\n\n* You talk directly to the person building your automation\n* No handoffs, no miscommunication layers\n* Faster iteration (changes happen in hours, not weeks\n* Lower cost) no agency markup\n\nFor complex enterprise projects, agencies make sense. For focused automation work, a senior builder is faster and more cost-effective.",
+      "a_12": "Agencies have overhead, account managers, and juniors doing the actual work. With me:\n\n* You talk directly to the person building your automation\n* No handoffs, no miscommunication layers\n* No agency markup\n\nFor complex enterprise projects, agencies make sense. For focused automation work, one experienced developer is often faster and cheaper.",
       "q_13": "What if the automation doesn't work as expected?",
       "a_13": "Every project includes a testing phase before go-live. But if something breaks after deployment:\n\n* First 30 days: I fix it at no extra cost\n* All projects come with documentation so your team can troubleshoot basics\n* I offer support packages for ongoing maintenance\n\nAutomation isn't set-and-forget. Systems change, APIs update, requirements evolve. I build with maintainability in mind and stay available when you need adjustments."
     },
@@ -141,12 +140,12 @@
       "savings_label": "Estimated annual savings",
       "hours_saved_label": "Hours freed up per year",
       "per_year": "per year",
-      "disclaimer": "A rough estimate based on your inputs, not a quote. Most automation projects pay for themselves within 3-6 months.",
+      "disclaimer": "A rough estimate based on your inputs, not a quote.",
       "cta": "Run the numbers for your case, free call"
     },
     "newsletter": {
       "title": "Stay Updated",
-      "subtitle": "Get automation tips, reference builds, and insights delivered to your inbox.",
+      "subtitle": "Get automation tips and insights delivered to your inbox.",
       "placeholder": "Enter your email",
       "button": "Subscribe",
       "success_title": "Welcome aboard!",
@@ -164,21 +163,20 @@
     "services": {
       "index": {
         "meta_title": "Automation Services - Cut the Manual Work in Your Business",
-        "meta_description": "Explore our automation services: CRM & Sales, Document Workflows, Communication Automation, and System Integrations. Find the right solution for your business.",
-        "title": "Our Automation Services",
+        "meta_description": "Automation services: CRM & Sales, Document Workflows, Communication Automation, and System Integrations. Find the right solution for your business.",
+        "title": "Automation Services",
         "subtitle": "Four areas where the right automation gives your team its week back: built to be owned, not rented.",
         "cta": "Book a free consultation"
       },
       "depth": {
-        "title": "How we actually build it",
-        "text": "No-code tools are where we start, not where we stop. When a workflow needs real code (batching, retries, state, custom logic) we write and own it, so it holds up in production.",
+        "title": "How I actually build it",
+        "text": "No-code tools are where I start, not where I stop. When a workflow needs real code (batching, retries, state, custom logic), I write it as code, so it holds up in production.",
         "link_text": "Read: where n8n stops and code starts"
       },
       "offers": {
         "eyebrow": "Fixed packages, clear scope",
         "title": "Productized packages",
         "subtitle": "Clear scope and clear timeline, you know where you stand before the first call. Each package is a starting point, then tailored to your processes and handed over documented, so nothing is locked to me. Pricing depends on the concrete scope and is confirmed on the intro call. Larger work is quoted individually.",
-        "net_note": "Prices are net, plus VAT, for the defined scope.",
         "cta_label": "One of these a fit? Let's confirm it on the intro call.",
         "timeline_label": "Timeline",
         "includes_label": "Included",
@@ -230,7 +228,7 @@
         "problem_title": "The Challenge",
         "problem_text": "Your sales team spends more time updating spreadsheets than selling. Leads get lost, follow-ups are inconsistent, and you have no idea which deals will close this month. Manual data entry means your CRM is always outdated.",
         "solution_title": "The Solution",
-        "solution_text": "We build automated pipelines that keep your CRM alive. Leads are scored and assigned automatically. Follow-up sequences run without manual effort. Your team focuses on closing deals while the system handles the administration.",
+        "solution_text": "I build automated pipelines that keep your CRM alive. Leads are scored and assigned automatically. Follow-up sequences run without manual effort. Your team focuses on closing deals while the system handles the administration.",
         "use_cases_title": "Use Cases",
         "use_cases": [
           "Automatic lead scoring based on behavior and profile data",
@@ -241,10 +239,9 @@
         ],
         "benefits_title": "Benefits",
         "benefits": [
-          "Reduce manual data entry by 80%",
+          "Less manual data entry",
           "Respond to leads within minutes, not hours",
-          "Never lose a deal due to missed follow-ups",
-          "Get accurate forecasting with real-time data"
+          "Follow-ups go out on schedule"
         ],
         "cta": "Automate your sales pipeline",
         "back_to_services": "Back to Services"
@@ -258,7 +255,7 @@
         "problem_title": "The Challenge",
         "problem_text": "Invoices pile up waiting for processing. Reports take days to compile from multiple sources. Contract data lives in PDFs that nobody can search. Every document creates manual work.",
         "solution_title": "The Solution",
-        "solution_text": "We build automated document pipelines. Invoices are extracted, validated, and routed for approval automatically. Reports compile themselves from your data sources. Document data becomes searchable and actionable.",
+        "solution_text": "I build automated document pipelines. Invoices are extracted, validated, and routed for approval automatically. Reports compile themselves from your data sources. Document data becomes searchable and actionable.",
         "use_cases_title": "Use Cases",
         "use_cases": [
           "Invoice data extraction and automatic booking",
@@ -271,8 +268,8 @@
         "benefits": [
           "Process invoices in minutes instead of days",
           "Generate reports automatically overnight",
-          "Find any document data in seconds",
-          "Eliminate data entry errors"
+          "Search document data instead of opening PDFs",
+          "Catch data entry errors before they reach your books"
         ],
         "cta": "Automate your document workflows",
         "back_to_services": "Back to Services"
@@ -286,7 +283,7 @@
         "problem_title": "The Challenge",
         "problem_text": "New customers don't get the onboarding they need. Support tickets bounce between teams. Appointment reminders are sent manually - or forgotten. Your communication is reactive, not proactive.",
         "solution_title": "The Solution",
-        "solution_text": "We build communication workflows that run automatically. Every customer gets the same great experience. Support tickets route to the right team instantly. Reminders and updates send themselves.",
+        "solution_text": "I build communication workflows that run automatically. Every customer gets the same great experience. Support tickets route to the right team instantly. Reminders and updates send themselves.",
         "use_cases_title": "Use Cases",
         "use_cases": [
           "Customer onboarding sequences across channels",
@@ -310,11 +307,11 @@
         "meta_title": "Integrations & APIs - Connect Your Business Tools",
         "meta_description": "Build reliable integrations between your CRM, ERP, shop system, and other tools. One source of truth, no manual exports.",
         "title": "Integrations & APIs",
-        "subtitle": "Your tools should talk to each other. We make it happen.",
+        "subtitle": "Your tools should talk to each other. I make it happen.",
         "problem_title": "The Challenge",
         "problem_text": "Your team switches between five apps to complete one task. Data lives in silos that don't sync. Export-import routines run weekly, creating lag and errors. No single source of truth exists.",
         "solution_title": "The Solution",
-        "solution_text": "We build integrations that connect your tools in real-time. Data flows automatically where it needs to go. Custom APIs fill gaps when off-the-shelf solutions don't fit. Your systems become one ecosystem.",
+        "solution_text": "I build integrations that connect your tools in real-time. Data flows automatically where it needs to go. Custom APIs fill gaps when off-the-shelf solutions don't fit. Your systems become one ecosystem.",
         "use_cases_title": "Use Cases",
         "use_cases": [
           "Real-time sync between CRM and ERP systems",
@@ -325,9 +322,9 @@
         ],
         "benefits_title": "Benefits",
         "benefits": [
-          "Eliminate manual data transfers",
+          "Replace manual exports and imports",
           "Get real-time visibility across systems",
-          "Reduce sync errors to zero",
+          "Spot sync errors when they happen",
           "Scale without adding admin overhead"
         ],
         "cta": "Connect your systems",
@@ -336,17 +333,16 @@
     },
     "portfolio": {
       "meta_title": "Projects & Live Demos - Business Automation in Action",
-      "meta_description": "Try real automation systems right in your browser: AI invoice reading, instant lead response, meeting minutes, spreadsheet migration, and an AI support assistant: plus the reference builds behind them.",
+      "meta_description": "Try automation demos in your browser: AI invoice reading, instant lead response, meeting minutes, spreadsheet cleaning, and an AI support assistant.",
       "title": "Projects & Live Demos",
-      "subtitle": "Don't take my word for it, try the automation yourself. Every demo below is a working system you can run in your browser, built with the same tools I use on client projects.",
+      "subtitle": "Don't take my word for it, try the automation yourself. The demos below run in your browser, on your own input.",
       "demos_title": "Try the demos",
-      "demos_subtitle": "Five working automations. Each one runs live: give it your own input and watch it work.",
-      "case_studies_title": "Reference builds",
-      "case_studies_subtitle": "How these building blocks come together into a full system, node by node.",
+      "demos_subtitle": "Five automations. Four run live on your own input; the meeting bot currently returns a sample summary.",
+      "case_studies_title": "Client work",
+      "case_studies_subtitle": "A real engagement, written up without naming the client.",
       "workflows_title": "Download the actual workflows",
-      "workflows_subtitle": "The demos above aren't mock-ups or screenshots. Each one runs on a real n8n workflow. This is the exact JSON I run, exported straight from n8n. Import it, open every node, and see precisely how it works.",
+      "workflows_subtitle": "The demos above run on real n8n workflows. Four of these files are exports from my own n8n; the invoice file is a starter written by hand. The live invoice and meeting demos run variants wired to other model providers, and the live FAQ demo searches with full-text search instead of embeddings. Import any file, open every node, and see how it works.",
       "workflows_cta": "Download workflow",
-      "workflows_note": "Every reference build below ships its workflow the same way.",
       "live_badge": "Live demo",
       "problem_label": "Problem",
       "solution_label": "Solution",
@@ -358,10 +354,10 @@
       "projects": {
         "invoice": {
           "title": "AI Invoice Reader",
-          "tagline": "From PDF to booked data in seconds",
+          "tagline": "From PDF to structured data in seconds",
           "problem": "Teams retype invoice data into accounting software by hand: slow, error-prone, and impossible to audit.",
-          "solution": "A workflow reads each invoice with a vision model, extracts vendor, amount, VAT and line items, validates them, and routes clean data onward, with a human-review path for anything uncertain.",
-          "result": "A scanned invoice becomes validated, structured data in seconds: try it on your own document above.",
+          "solution": "A workflow reads each invoice with a vision model and returns vendor, amounts, VAT and line items as structured data.",
+          "result": "A scanned invoice becomes structured data in seconds: try it on your own document above.",
           "tags": [
             "Vision AI",
             "Document workflow",
@@ -372,20 +368,20 @@
           "title": "Lightning Lead Response",
           "tagline": "Answer every lead in minutes, not hours",
           "problem": "Leads that wait hours for a reply go cold, and enquiries that arrive after hours are lost overnight.",
-          "solution": "Each incoming lead is scored and answered with a personalised, on-brand reply within minutes, scheduled to business hours, and logged to your CRM with a follow-up task.",
+          "solution": "Each incoming lead is scored and answered with a personalised, on-brand reply within minutes.",
           "result": "An incoming lead gets a scored, personalised reply in under a minute, at any hour.",
           "tags": [
             "Lead automation",
             "Personalised AI",
-            "CRM"
+            "Lead scoring"
           ]
         },
         "meeting": {
           "title": "Meeting Minutes Bot",
           "tagline": "From a one-hour call to structured notes",
           "problem": "Notes are incomplete, action items get lost, and there's no searchable record of what was decided.",
-          "solution": "Upload the recording: it's transcribed, summarised, and turned into clear decisions and owner-assigned action items, then distributed and archived.",
-          "result": "A one-hour meeting becomes structured minutes in about two minutes.",
+          "solution": "Upload the recording: it's transcribed, summarised, and turned into clear decisions and owner-assigned action items, then sent out by email.",
+          "result": "The live demo currently returns a sample summary, because the transcription service is not deployed on the demo server. The downloadable workflow transcribes with Whisper.",
           "tags": [
             "Transcription",
             "Summarisation",
@@ -394,13 +390,13 @@
         },
         "excel": {
           "title": "Spreadsheet Rescue",
-          "tagline": "From spreadsheet chaos to a clean system",
+          "tagline": "From spreadsheet chaos to a clean list",
           "problem": "Critical processes run on fragile spreadsheets: manual entry, version chaos, silent formula breaks, and no validation.",
-          "solution": "The workflow analyses your sheet, proposes a clean schema, then deduplicates, standardises and validates the data on its way into a proper system.",
-          "result": "Messy, copy-pasted tables become a structured, validated dataset you can trust.",
+          "solution": "The workflow cleans your rows: it trims and standardises fields, normalises email addresses and phone numbers, removes duplicates including near-matches, and returns a clean CSV with a log of every change.",
+          "result": "Messy, copy-pasted tables become a clean dataset, with every change listed for you to check.",
           "tags": [
-            "Data migration",
-            "Schema detection",
+            "Data cleaning",
+            "Deduplication",
             "Validation"
           ]
         },
@@ -445,9 +441,9 @@
       "subline": "Weniger manuelle Arbeit. Mehr Zeit fürs Wesentliche.",
       "headline_start": "Automatisierung, die Ihnen gehört",
       "headline_end": "entwickelt, dokumentiert, an Ihr Team übergeben.",
-      "intro_text": "Der schnelle Start sind bewährte Tools: n8n, KI, saubere Integrationen. Das bleibende Ergebnis ist ein maßgeschneidertes System, das auf Ihre Prozesse zugeschnitten ist, Ihnen gehört und auf Ihrer eigenen Infrastruktur läuft, entwickelt von jemandem, der jede Ebene des Stacks kennt.\n\nKein Low-Code von der Stange zum Mieten, das Sie nicht ändern können: belastbare, maßgeschneiderte Automatisierung mit klarem Return, dokumentiert und an Ihr Team übergeben. Keine Blackbox, kein Vendor-Lock-in.",
+      "intro_text": "Der schnelle Start sind bewährte Tools: n8n, KI, saubere Integrationen. Das bleibende Ergebnis ist ein maßgeschneidertes System, das auf Ihre Prozesse zugeschnitten ist, Ihnen gehört und auf Ihrer eigenen Infrastruktur läuft, entwickelt von jemandem, der jede Ebene des Stacks kennt.\n\nKein Low-Code von der Stange zum Mieten, das Sie nicht ändern können: belastbare, maßgeschneiderte Automatisierung, dokumentiert und an Ihr Team übergeben. Keine Blackbox, kein Vendor-Lock-in.",
       "point_1_start": "CRM & Vertrieb",
-      "point_1_end": "Automatisieren Sie Lead-Management, Follow-ups und Deal-Fortschritt. Verpassen Sie keine Chance mehr.",
+      "point_1_end": "Automatisieren Sie Lead-Management, Follow-ups und Deal-Fortschritt. Follow-ups gehen pünktlich raus.",
       "point_2_start": "Dokumenten-Workflows",
       "point_2_end": "Verarbeiten Sie Rechnungen, generieren Sie Berichte und synchronisieren Sie Daten automatisch zwischen Systemen.",
       "point_3_start": "Smarte Integrationen",
@@ -472,12 +468,12 @@
       "problem_4_headline": "Tools, die nicht miteinander sprechen?",
       "problem_4_text": "Wechselt Ihr Team täglich zwischen 5+ Apps? Erfordert Datensynchronisation manuelle Exporte und Importe? Sind Fehler häufig?",
       "solution_headline": "Was wäre, wenn Sie...",
-      "solution_subline": "...die repetitive Arbeit automatisieren könnten? Wir entwickeln Automatisierungslösungen, die Zeit sparen, Fehler reduzieren und Ihr Team für wertvolle Arbeit freistellen.",
+      "solution_subline": "...die repetitive Arbeit automatisieren könnten? Ich entwickle Automatisierungen, die Zeit sparen, Fehler reduzieren und Ihr Team für wertvolle Arbeit freistellen.",
       "solution_footer": "Lassen Sie uns gemeinsam herausfinden, welche Prozesse in Ihrem Unternehmen bereit für Automatisierung sind.",
       "solution_1_headline": "Ihren Vertriebsprozess automatisieren könnten?",
       "solution_1_text": "Leads werden automatisch bewertet, den richtigen Personen zugewiesen und Follow-up-Sequenzen ausgelöst. Das CRM aktualisiert sich selbst, Deals schreiten voran, und Ihr Team konzentriert sich aufs Abschließen.",
       "solution_2_headline": "Dokumente automatisch verarbeiten könnten?",
-      "solution_2_text": "Extrahieren Sie Daten aus Rechnungen, Verträgen und Formularen. Leiten Sie sie zur Freigabe weiter. Synchronisieren Sie mit Ihrem Buchhaltungssystem. Was Stunden dauerte, braucht jetzt Sekunden.",
+      "solution_2_text": "Extrahieren Sie Daten aus Rechnungen, Verträgen und Formularen. Leiten Sie sie zur Freigabe weiter. Synchronisieren Sie mit Ihrem Buchhaltungssystem.",
       "solution_3_headline": "Ihre Kundenkommunikation auf Autopilot stellen könnten?",
       "solution_3_text": "Automatisierte Onboarding-Sequenzen, Terminerinnerungen, Support-Ticket-Routing. Die richtige Nachricht erreicht die richtige Person zur richtigen Zeit.",
       "solution_4_headline": "alle Ihre Tools verbinden könnten?",
@@ -497,7 +493,6 @@
       "outro_question": "Warum mit mir arbeiten?",
       "outro_bullets": [
         "Fokus auf ROI: jede Automatisierung sollte sich in gesparter Zeit oder reduzierten Fehlern auszahlen.",
-        "Lösungen, die mitwachsen: gebaut für das 10-fache Ihres aktuellen Volumens.",
         "Sie behalten die Kontrolle: ich schule Ihr Team und dokumentiere alles.",
         "Kein Vendor Lock-in: ich nutze offene Standards und Tools, die Sie selbst verwalten können."
       ],
@@ -514,31 +509,31 @@
         "Workflow-Automatisierung, selbst gehostetes n8n"
       ],
       "mission_title": "Mission",
-      "mission_statement": "Ich finde nicht, dass ein Unternehmen seine Woche mit Arbeit verbringen sollte, die ein Computer besser erledigt.\n\nAlso helfe ich mittelständischen Unternehmen, die Automatisierungen zu finden, die sich lohnen, und baue sie richtig. Nicht in einem Low-Code-Tool zusammengeklickt, sondern so entwickelt, dass sie Ihnen gehören: Sie laufen auf Ihrer Infrastruktur und bleiben von Ihren eigenen Leuten wartbar.\n\nJede Automatisierung hat einen klaren Return. Keine Blackbox, keine Abhängigkeit von mir.",
+      "mission_statement": "Ich finde nicht, dass ein Unternehmen seine Woche mit Arbeit verbringen sollte, die ein Computer besser erledigt.\n\nAlso helfe ich mittelständischen Unternehmen, die Automatisierungen zu finden, die sich lohnen, und baue sie richtig. Nicht in einem Low-Code-Tool zusammengeklickt, sondern so entwickelt, dass sie Ihnen gehören: Sie laufen auf Ihrer Infrastruktur und bleiben von Ihren eigenen Leuten wartbar.\n\nBevor ich baue, rechnen wir aus, ob es sich trägt. Keine Blackbox, keine Abhängigkeit von mir.",
       "career_title": "Erfahrung",
       "career": "Ich entwickle Software und betreibe sie danach. Diese zweite Hälfte überlebt die meiste Automatisierung nicht.\n\nHeute verantworte ich das Backend und die gesamte produktive Infrastruktur hinter einem öffentlichen Zahlungsprotokoll: Datenbanken mit automatischem Failover, Überwachung und Deployments für Staging und Produktion. Sieben Dienste, 99,99 % Verfügbarkeit, öffentlich ausgewiesen.\n\nDavor: Full-Stack-Produktarbeit, ereignisgesteuerte Datenarchitektur am Fraunhofer-Institut und KI-Funktionen, die in den Betrieb gegangen sind statt als Demo zu enden. Genau das braucht Ihre Automatisierung: Sie muss auch am Dienstagmorgen halten, wenn niemand hinsieht.\n\nSeit 2018 reicht das von mobilen Anwendungen über Full-Stack-Produkte und ereignisgesteuerte Datentechnik bis zu Backend und Infrastruktur, an einem Forschungsinstitut, in zwei SaaS-Unternehmen, bei einem Anbieter von Blockchain-Infrastruktur und in einem Start-up, das ich mitgegründet habe. Vier Junior-Entwickler habe ich dabei betreut.\n\nEin Teil davon ist öffentlich, Sie müssen mir also nicht glauben. Meine Arbeit bei EthGlobal Paris hat vier Auszeichnungen erhalten, darunter Best ERC-4337 der Ethereum Foundation und den zweiten Platz von MakerDAO. Eine Android-Tastatur von mir ist als Open Source veröffentlicht, mit signierten Updates aus einem eigenen Paket-Repository.",
       "career_link": "Der vollständige Verlauf auf leinss.xyz",
       "background_title": "Ansatz",
-      "background": "Ich bin in der Region Stuttgart aufgewachsen, im Herzen der deutschen Industrie und des Mittelstands, und kenne den Druck, unter dem diese Unternehmen stehen.\n\nSie müssen digitalisieren und automatisieren, können sich aber keine Enterprise-Berater oder jahrelangen Rollouts leisten.\n\nLow-Code-Tools sind ein schneller Start, und ich nutze sie, wo sie passen. Aber belastbare, anpassbare Automatisierung, die mit Ihnen wächst, braucht echtes Engineering: die Fullstack-Art, nicht einen Freelancer, der fremde SaaS zusammensteckt. Genau das bringe ich zu Unternehmen, die wachsen wollen, ohne für jedes Projekt ein eigenes IT-Team zu haben.\n\nIn der Praxis fangen Mandate klein an und wachsen. Ein laufender Kunde kam wegen einer einzigen Schnittstelle zwischen zwei Systemen, die nicht miteinander sprachen. Heute laufen darüber ein produktiver Online-Shop, die Backoffice-Anwendung, in der das Team seine Produkte pflegt, eine Veranstaltungsseite und die Anbindung an ein fremdes Lieferkettensystem. Alles aus einer Hand, damit nichts zwischen mehreren Dienstleistern liegen bleibt."
+      "background": "Ich bin in der Region Stuttgart aufgewachsen, im Herzen der deutschen Industrie und des Mittelstands, und kenne den Druck, unter dem diese Unternehmen stehen.\n\nSie müssen digitalisieren und automatisieren, können sich aber keine Enterprise-Berater oder jahrelangen Rollouts leisten.\n\nLow-Code-Tools sind ein schneller Start, und ich nutze sie, wo sie passen. Aber belastbare, anpassbare Automatisierung, die mit Ihnen wächst, braucht echtes Engineering: die Fullstack-Art, nicht einen Freelancer, der fremde SaaS zusammensteckt. Genau das bringe ich zu Unternehmen, die wachsen wollen, ohne für jedes Projekt ein eigenes IT-Team zu haben.\n\nFür einen Kunden habe ich einen produktiven Online-Shop gebaut, die Backoffice-Anwendung, in der sein Team die Produkte pflegt, eine Veranstaltungsseite und die Anbindung an ein fremdes Lieferkettensystem. Alles aus einer Hand, damit nichts zwischen mehreren Dienstleistern liegen blieb."
     },
     "faq": {
       "tag": "FAQ",
       "title": "Häufig gestellte Fragen",
       "subtitle": "Antworten auf häufige Fragen zur Geschäftsautomatisierung.",
       "q_1": "Woran erkenne ich, dass ich Automatisierung brauche?",
-      "a_1": "Sie sind bereit für Automatisierung, wenn:\n\n* Jemand im Team dieselbe Aufgabe mehr als 5x pro Woche macht\n* Sie Daten manuell zwischen Systemen kopieren\n* Fehler aus manueller Arbeit Sie Geld oder Reputation kosten\n* Wachstum blockiert ist, weil Prozesse nicht skalieren\n\nErkennen Sie zwei oder mehr davon, wird sich Automatisierung wahrscheinlich innerhalb von Monaten amortisieren.",
+      "a_1": "Sie sind bereit für Automatisierung, wenn:\n\n* Jemand im Team dieselbe Aufgabe mehr als 5x pro Woche macht\n* Sie Daten manuell zwischen Systemen kopieren\n* Fehler aus manueller Arbeit Sie Geld oder Reputation kosten\n* Wachstum blockiert ist, weil Prozesse nicht skalieren\n\nErkennen Sie zwei oder mehr davon, lohnt sich ein genauerer Blick.",
       "q_2": "Was genau bieten Sie an?",
       "a_2": "Ich biete Beratung und Implementierung für Geschäftsautomatisierung. Dazu gehören:\n\n* Prozessanalyse und Automatisierungs-Roadmapping\n* Workflow-Automatisierung (CRM, Vertrieb, Operations)\n* Dokumentenverarbeitung und Datenpipeline-Einrichtung\n* Systemintegration und API-Entwicklung",
       "q_3": "Mit welchen Tools arbeiten Sie?",
       "a_3": "Ich starte mit dem, was am schnellsten Nutzen bringt, oft einer Low-Code-Plattform wie n8n für einfachere Workflows. Aber ich bin Fullstack-Engineer, kein reiner Low-Code-Freelancer: Wenn ein Workflow belastbar, anpassbar oder wirklich Ihr Eigentum sein muss, baue ich ihn in echtem Code:\n\n* Low-Code (n8n) für den schnellen, einfachen Start\n* Custom-Entwicklung für alles Komplexe oder Langlebige\n* Meist ein Hybrid: die einfachen Teile schnell, die wichtigen Teile auf Dauer entwickelt",
       "q_4": "Wie lange dauert die Implementierung?",
-      "a_4": "Das hängt von der Komplexität ab:\n\n* Einfache Automatisierungen: 1-2 Wochen\n* CRM-Workflow-Umbauten: 4-8 Wochen\n* Multi-System-Integrationen: 2-3 Monate\n\nWir beginnen mit Quick Wins und bauen darauf auf.",
+      "a_4": "Das hängt vom Umfang ab. Die festen Pakete:\n\n* Infrastruktur-Audit: ca. 1 Woche\n* KI-Feature-Sprint: 2 Wochen\n* MVP-Entwicklung: 4 Wochen\n\nGrößere Vorhaben bekommen ihren Zeitplan mit dem schriftlichen Angebot. Wir beginnen mit Quick Wins und bauen darauf auf.",
       "q_5": "Brauchen wir interne technische Expertise?",
       "a_5": "Nein. Ich entwerfe Lösungen, die Ihr Team verstehen und verwalten kann. Jedes Projekt enthält Schulung und Dokumentation. Für laufende Wartung biete ich Support-Pakete an oder kann Ihr IT-Team schulen.",
       "q_6": "Welchen ROI können wir erwarten?",
-      "a_6": "Echte Beispiele aus aktuellen Projekten:\n\n* Rechnungsverarbeitung: 4 Stunden/Woche → 15 Minuten (automatische Extraktion + Weiterleitung)\n* Lead-Follow-up: Reaktionszeit von 6 Stunden → unter 5 Minuten\n* Monatsreporting: 2 Tage manuelle Arbeit → automatisch über Nacht generiert\n* Daten-Sync-Fehler: Von ~20/Monat → null\n\nDie meisten Automatisierungen amortisieren sich innerhalb von 3-6 Monaten. Wir berechnen Ihren spezifischen ROI vor Projektstart.",
+      "a_6": "Zahlen nenne ich erst, wenn ich Ihren Prozess gesehen habe. Im kostenlosen Gespräch schätzen wir, wie viele Stunden der Prozess heute kostet und welcher Anteil automatisierbar ist. Das Audit hält diese Schätzung schriftlich fest, bevor Sie sich für eine Umsetzung entscheiden.",
       "q_7": "Was ist mit Datensicherheit?",
-      "a_7": "Alle Implementierungen entsprechen DSGVO-Anforderungen. Daten bleiben in Ihren Systemen oder bei zugelassenen EU/deutschen Anbietern. Ich benötige keinen Zugriff auf Produktionsdaten für die Entwicklung: wir arbeiten mit Testdaten und strengen Zugriffskontrollen.",
+      "a_7": "Wohin Ihre Daten gehen, legen wir vor dem Bau gemeinsam fest: Ihre eigenen Systeme, ein Anbieter, den Sie freigeben, oder ein lokales Modell, wenn nichts das Haus verlassen darf. Ich benötige keinen Zugriff auf Produktionsdaten für die Entwicklung: wir arbeiten mit Testdaten und strengen Zugriffskontrollen.",
       "q_8": "Was kostet das?",
       "a_8": "Ich arbeite auf drei Arten, und Sie kennen den Preis, bevor die Arbeit beginnt:\n\n* Automatisierungs-Audit + Roadmap: zum Festpreis; den priorisierten Plan behalten Sie, selbst wenn wir danach aufhören\n* Umsetzung: pro Projekt kalkuliert, so zugeschnitten, dass sie sich durch gesparte Zeit oder weniger Fehler trägt\n* Laufender Support: eine monatliche Pauschale, nur wenn Sie eine wollen\n\nJede Zusammenarbeit startet mit einem kostenlosen Gespräch und einem schriftlichen Angebot. Keine Überraschungen nach Stunden.",
       "q_9": "Können Sie sich in unsere bestehenden Systeme integrieren?",
@@ -548,7 +543,7 @@
       "q_11": "Wie starten wir?",
       "a_11": "Buchen Sie ein kostenloses 20-Minuten-Gespräch. So läuft es ab:\n\n1. Sie beschreiben einen Prozess, der Zeit frisst\n2. Ich sage Ihnen, ob er automatisierbar ist und grob wie\n3. Wenn es passt, erhalten Sie innerhalb von 48h ein konkretes Angebot\n\nKein Pitch-Deck, kein Verkaufsdruck. Nur ein direktes Gespräch darüber, ob Automatisierung für Sie Sinn macht.",
       "q_12": "Warum mit einem Solo-Berater statt einer Agentur arbeiten?",
-      "a_12": "Agenturen haben Overhead, Account Manager und Junioren, die die eigentliche Arbeit machen. Bei mir:\n\n* Sie sprechen direkt mit der Person, die Ihre Automatisierung baut\n* Keine Übergaben, keine Kommunikationsebenen\n* Schnellere Iteration (Änderungen passieren in Stunden, nicht Wochen\n* Geringere Kosten) kein Agenturaufschlag\n\nFür komplexe Enterprise-Projekte machen Agenturen Sinn. Für fokussierte Automatisierungsarbeit ist ein erfahrener Builder schneller und kosteneffizienter.",
+      "a_12": "Agenturen haben Overhead, Account Manager und Junioren, die die eigentliche Arbeit machen. Bei mir:\n\n* Sie sprechen direkt mit der Person, die Ihre Automatisierung baut\n* Keine Übergaben, keine Kommunikationsebenen\n* Kein Agenturaufschlag\n\nFür komplexe Enterprise-Projekte machen Agenturen Sinn. Für fokussierte Automatisierungsarbeit ist ein erfahrener Entwickler oft schneller und günstiger.",
       "q_13": "Was, wenn die Automatisierung nicht wie erwartet funktioniert?",
       "a_13": "Jedes Projekt enthält eine Testphase vor dem Go-Live. Aber falls nach dem Deployment etwas nicht läuft:\n\n* Erste 30 Tage: Ich behebe es ohne Zusatzkosten\n* Alle Projekte kommen mit Dokumentation, damit Ihr Team Basics selbst lösen kann\n* Ich biete Support-Pakete für laufende Wartung\n\nAutomatisierung ist nicht \"einrichten und vergessen\". Systeme ändern sich, APIs werden aktualisiert, Anforderungen entwickeln sich. Ich baue mit Wartbarkeit im Blick und bleibe verfügbar, wenn Sie Anpassungen brauchen."
     },
@@ -561,12 +556,12 @@
       "savings_label": "Geschätzte jährliche Ersparnis",
       "hours_saved_label": "Freigesetzte Stunden pro Jahr",
       "per_year": "pro Jahr",
-      "disclaimer": "Eine grobe Schätzung auf Basis Ihrer Eingaben, kein Angebot. Die meisten Automatisierungsprojekte amortisieren sich innerhalb von 3-6 Monaten.",
+      "disclaimer": "Eine grobe Schätzung auf Basis Ihrer Eingaben, kein Angebot.",
       "cta": "Für Ihren Fall durchrechnen, kostenloses Gespräch"
     },
     "newsletter": {
       "title": "Bleiben Sie auf dem Laufenden",
-      "subtitle": "Erhalten Sie Automatisierungstipps, Referenz-Builds und Einblicke direkt in Ihr Postfach.",
+      "subtitle": "Erhalten Sie Automatisierungstipps und Einblicke direkt in Ihr Postfach.",
       "placeholder": "Ihre E-Mail-Adresse",
       "button": "Abonnieren",
       "success_title": "Willkommen an Bord!",
@@ -584,21 +579,20 @@
     "services": {
       "index": {
         "meta_title": "Automatisierungslösungen - Optimieren Sie Ihr Unternehmen",
-        "meta_description": "Entdecken Sie unsere Automatisierungslösungen: CRM & Vertrieb, Dokumenten-Workflows, Kommunikationsautomatisierung und Systemintegrationen.",
-        "title": "Unsere Automatisierungslösungen",
+        "meta_description": "Automatisierungslösungen: CRM & Vertrieb, Dokumenten-Workflows, Kommunikationsautomatisierung und Systemintegrationen.",
+        "title": "Automatisierungslösungen",
         "subtitle": "Vier Bereiche, in denen die richtige Automatisierung Ihrem Team die Woche zurückgibt: gebaut, um zu besitzen, nicht zu mieten.",
         "cta": "Kostenloses Erstgespräch buchen"
       },
       "depth": {
-        "title": "Wie wir es tatsächlich bauen",
-        "text": "No-Code-Tools sind unser Start, nicht unser Ende. Wenn ein Workflow echten Code braucht (Batching, Retries, Zustand, eigene Logik) schreiben und besitzen wir ihn, damit er im Produktivbetrieb hält.",
+        "title": "Wie ich es tatsächlich baue",
+        "text": "No-Code-Tools sind mein Start, nicht mein Ende. Wenn ein Workflow echten Code braucht (Batching, Retries, Zustand, eigene Logik), schreibe ich ihn als Code, damit er im Produktivbetrieb hält.",
         "link_text": "Lesen: Wo n8n aufhört und Code anfängt"
       },
       "offers": {
         "eyebrow": "Feste Pakete, klarer Umfang",
         "title": "Produktisierte Pakete",
         "subtitle": "Klarer Umfang und klarer Zeitrahmen. Sie wissen vor dem ersten Gespräch, woran Sie sind. Jedes Paket ist ein Ausgangspunkt und wird dann auf Ihre Prozesse maßgeschneidert und dokumentiert übergeben, nichts bleibt an mich gebunden. Der Preis richtet sich nach dem konkreten Umfang und wird im Erstgespräch geklärt. Größere Vorhaben werden individuell angeboten.",
-        "net_note": "Preise verstehen sich netto, zzgl. USt., für den definierten Umfang.",
         "cta_label": "Passt eines dieser Pakete? Lassen Sie es uns im Erstgespräch klären.",
         "timeline_label": "Dauer",
         "includes_label": "Enthalten",
@@ -650,7 +644,7 @@
         "problem_title": "Die Herausforderung",
         "problem_text": "Ihr Vertriebsteam verbringt mehr Zeit mit Tabellen als mit Verkaufen. Leads gehen verloren, Follow-ups sind uneinheitlich, und Sie wissen nicht, welche Deals diesen Monat abschließen. Manuelle Dateneingabe bedeutet: Ihr CRM ist immer veraltet.",
         "solution_title": "Die Lösung",
-        "solution_text": "Wir bauen automatisierte Pipelines, die Ihr CRM am Leben halten. Leads werden automatisch bewertet und zugewiesen. Follow-up-Sequenzen laufen ohne manuellen Aufwand. Ihr Team konzentriert sich aufs Abschließen, während das System die Verwaltung übernimmt.",
+        "solution_text": "Ich baue automatisierte Pipelines, die Ihr CRM am Leben halten. Leads werden automatisch bewertet und zugewiesen. Follow-up-Sequenzen laufen ohne manuellen Aufwand. Ihr Team konzentriert sich aufs Abschließen, während das System die Verwaltung übernimmt.",
         "use_cases_title": "Anwendungsfälle",
         "use_cases": [
           "Automatisches Lead-Scoring basierend auf Verhalten und Profildaten",
@@ -661,10 +655,9 @@
         ],
         "benefits_title": "Vorteile",
         "benefits": [
-          "Reduzieren Sie manuelle Dateneingabe um 80%",
+          "Weniger manuelle Dateneingabe",
           "Reagieren Sie auf Leads in Minuten, nicht Stunden",
-          "Verlieren Sie nie wieder einen Deal durch verpasste Follow-ups",
-          "Erhalten Sie genaue Forecasts mit Echtzeit-Daten"
+          "Follow-ups gehen pünktlich raus"
         ],
         "cta": "Vertriebspipeline automatisieren",
         "back_to_services": "Zurück zu Leistungen"
@@ -678,7 +671,7 @@
         "problem_title": "Die Herausforderung",
         "problem_text": "Rechnungen stapeln sich und warten auf Bearbeitung. Berichte dauern Tage, um sie aus mehreren Quellen zusammenzustellen. Vertragsdaten stecken in PDFs, die niemand durchsuchen kann. Jedes Dokument erzeugt manuelle Arbeit.",
         "solution_title": "Die Lösung",
-        "solution_text": "Wir bauen automatisierte Dokumenten-Pipelines. Rechnungen werden automatisch extrahiert, validiert und zur Freigabe weitergeleitet. Berichte erstellen sich selbst aus Ihren Datenquellen. Dokumentendaten werden durchsuchbar und nutzbar.",
+        "solution_text": "Ich baue automatisierte Dokumenten-Pipelines. Rechnungen werden automatisch extrahiert, validiert und zur Freigabe weitergeleitet. Berichte erstellen sich selbst aus Ihren Datenquellen. Dokumentendaten werden durchsuchbar und nutzbar.",
         "use_cases_title": "Anwendungsfälle",
         "use_cases": [
           "Rechnungsdaten-Extraktion und automatische Verbuchung",
@@ -691,8 +684,8 @@
         "benefits": [
           "Rechnungen in Minuten statt Tagen verarbeiten",
           "Berichte automatisch über Nacht generieren",
-          "Dokumentendaten in Sekunden finden",
-          "Dateneingabefehler eliminieren"
+          "Dokumentendaten durchsuchen statt PDFs zu öffnen",
+          "Eingabefehler abfangen, bevor sie in der Buchhaltung landen"
         ],
         "cta": "Dokumenten-Workflows automatisieren",
         "back_to_services": "Zurück zu Leistungen"
@@ -706,7 +699,7 @@
         "problem_title": "Die Herausforderung",
         "problem_text": "Neue Kunden erhalten nicht das Onboarding, das sie brauchen. Support-Tickets wandern zwischen Teams hin und her. Terminerinnerungen werden manuell verschickt, oder vergessen. Ihre Kommunikation ist reaktiv statt proaktiv.",
         "solution_title": "Die Lösung",
-        "solution_text": "Wir bauen Kommunikations-Workflows, die automatisch laufen. Jeder Kunde erhält dieselbe großartige Erfahrung. Support-Tickets landen sofort beim richtigen Team. Erinnerungen und Updates versenden sich selbst.",
+        "solution_text": "Ich baue Kommunikations-Workflows, die automatisch laufen. Jeder Kunde erhält dieselbe großartige Erfahrung. Support-Tickets landen sofort beim richtigen Team. Erinnerungen und Updates versenden sich selbst.",
         "use_cases_title": "Anwendungsfälle",
         "use_cases": [
           "Kunden-Onboarding-Sequenzen über alle Kanäle",
@@ -730,11 +723,11 @@
         "meta_title": "Integrationen & APIs - Verbinden Sie Ihre Business-Tools",
         "meta_description": "Bauen Sie zuverlässige Integrationen zwischen CRM, ERP, Shop-System und anderen Tools. Eine Quelle der Wahrheit, keine manuellen Exporte.",
         "title": "Integrationen & APIs",
-        "subtitle": "Ihre Tools sollten miteinander sprechen. Wir machen es möglich.",
+        "subtitle": "Ihre Tools sollten miteinander sprechen. Ich mache es möglich.",
         "problem_title": "Die Herausforderung",
         "problem_text": "Ihr Team wechselt zwischen fünf Apps, um eine Aufgabe zu erledigen. Daten leben in Silos, die sich nicht synchronisieren. Export-Import-Routinen laufen wöchentlich und erzeugen Verzögerungen und Fehler. Es gibt keine einzige Quelle der Wahrheit.",
         "solution_title": "Die Lösung",
-        "solution_text": "Wir bauen Integrationen, die Ihre Tools in Echtzeit verbinden. Daten fließen automatisch dorthin, wo sie gebraucht werden. Custom APIs schließen Lücken, wenn Standardlösungen nicht passen. Ihre Systeme werden zu einem Ökosystem.",
+        "solution_text": "Ich baue Integrationen, die Ihre Tools in Echtzeit verbinden. Daten fließen automatisch dorthin, wo sie gebraucht werden. Custom APIs schließen Lücken, wenn Standardlösungen nicht passen. Ihre Systeme werden zu einem Ökosystem.",
         "use_cases_title": "Anwendungsfälle",
         "use_cases": [
           "Echtzeit-Sync zwischen CRM und ERP-Systemen",
@@ -745,9 +738,9 @@
         ],
         "benefits_title": "Vorteile",
         "benefits": [
-          "Manuelle Datentransfers eliminieren",
+          "Manuelle Exporte und Importe ersetzen",
           "Echtzeit-Sichtbarkeit über alle Systeme",
-          "Sync-Fehler auf null reduzieren",
+          "Sync-Fehler sehen, sobald sie passieren",
           "Skalieren ohne zusätzlichen Admin-Aufwand"
         ],
         "cta": "Systeme verbinden",
@@ -756,17 +749,16 @@
     },
     "portfolio": {
       "meta_title": "Projekte & Live-Demos - Geschäftsautomatisierung in Aktion",
-      "meta_description": "Echte Automatisierungssysteme direkt im Browser ausprobieren: KI-Rechnungslesung, Blitz-Lead-Antwort, Meeting-Protokolle, Tabellen-Migration und ein KI-Support-Assistent: plus die Referenz-Builds dahinter.",
+      "meta_description": "Automatisierungs-Demos direkt im Browser ausprobieren: KI-Rechnungslesung, Blitz-Lead-Antwort, Meeting-Protokolle, Tabellen-Bereinigung und ein KI-Support-Assistent.",
       "title": "Projekte & Live-Demos",
-      "subtitle": "Verlassen Sie sich nicht auf Versprechen, testen Sie die Automatisierung selbst. Jede Demo unten ist ein funktionierendes System, das direkt in Ihrem Browser läuft, gebaut mit denselben Tools wie für Kundenprojekte.",
+      "subtitle": "Verlassen Sie sich nicht auf Versprechen, testen Sie die Automatisierung selbst. Die Demos unten laufen in Ihrem Browser, mit Ihren eigenen Daten.",
       "demos_title": "Demos ausprobieren",
-      "demos_subtitle": "Fünf funktionierende Automatisierungen. Jede läuft live: geben Sie eigene Daten ein und sehen Sie zu.",
-      "case_studies_title": "Referenz-Builds",
-      "case_studies_subtitle": "Wie diese Bausteine Node für Node zu einem vollständigen System zusammenkommen.",
+      "demos_subtitle": "Fünf Automatisierungen. Vier laufen live mit Ihren eigenen Daten; der Meeting-Bot zeigt derzeit ein Beispielprotokoll.",
+      "case_studies_title": "Kundenarbeit",
+      "case_studies_subtitle": "Ein echtes Mandat, beschrieben ohne den Kunden zu nennen.",
       "workflows_title": "Die echten Workflows herunterladen",
-      "workflows_subtitle": "Die Demos oben sind keine Mock-ups und keine Screenshots. Jede läuft auf einem echten n8n-Workflow. Das ist exakt die JSON-Datei, die ich betreibe, direkt aus n8n exportiert. Importieren Sie sie, öffnen Sie jeden Node und sehen Sie genau, wie es funktioniert.",
+      "workflows_subtitle": "Die Demos oben laufen auf echten n8n-Workflows. Vier dieser Dateien sind Exporte aus meinem eigenen n8n; die Rechnungsdatei ist ein von Hand geschriebener Starter. Die Live-Demos für Rechnung und Meeting laufen in Varianten mit anderen Modellanbietern, und die Live-FAQ-Demo sucht per Volltextsuche statt mit Embeddings. Importieren Sie eine Datei, öffnen Sie jeden Node und sehen Sie, wie es funktioniert.",
       "workflows_cta": "Workflow herunterladen",
-      "workflows_note": "Jeder Referenz-Build unten liefert seinen Workflow auf dieselbe Weise.",
       "live_badge": "Live-Demo",
       "problem_label": "Problem",
       "solution_label": "Lösung",
@@ -778,10 +770,10 @@
       "projects": {
         "invoice": {
           "title": "KI-Rechnungsleser",
-          "tagline": "Vom PDF zu verbuchten Daten in Sekunden",
+          "tagline": "Vom PDF zu strukturierten Daten in Sekunden",
           "problem": "Teams tippen Rechnungsdaten manuell in die Buchhaltung: langsam, fehleranfällig und ohne Prüfspur.",
-          "solution": "Ein Workflow liest jede Rechnung mit einem Vision-Modell, extrahiert Lieferant, Betrag, USt. und Positionen, validiert sie und leitet saubere Daten weiter, mit Prüfpfad für alles Unklare.",
-          "result": "Aus einer gescannten Rechnung werden in Sekunden validierte, strukturierte Daten: testen Sie es oben mit einem eigenen Dokument.",
+          "solution": "Ein Workflow liest jede Rechnung mit einem Vision-Modell und gibt Lieferant, Beträge, USt. und Positionen als strukturierte Daten zurück.",
+          "result": "Aus einer gescannten Rechnung werden in Sekunden strukturierte Daten: testen Sie es oben mit einem eigenen Dokument.",
           "tags": [
             "Vision-KI",
             "Dokumenten-Workflow",
@@ -792,20 +784,20 @@
           "title": "Blitz-Antwort für Leads",
           "tagline": "Jeden Lead in Minuten beantworten, nicht in Stunden",
           "problem": "Leads, die Stunden auf Antwort warten, werden kalt, und Anfragen nach Feierabend gehen über Nacht verloren.",
-          "solution": "Jeder eingehende Lead wird bewertet und innerhalb von Minuten mit einer persönlichen, markengerechten Antwort beantwortet, auf Geschäftszeiten geplant und mit Folgeaufgabe im CRM protokolliert.",
+          "solution": "Jeder eingehende Lead wird bewertet und innerhalb von Minuten mit einer persönlichen, markengerechten Antwort beantwortet.",
           "result": "Ein eingehender Lead erhält in unter einer Minute eine bewertete, personalisierte Antwort: zu jeder Uhrzeit.",
           "tags": [
             "Lead-Automation",
             "Persönliche KI",
-            "CRM"
+            "Lead-Bewertung"
           ]
         },
         "meeting": {
           "title": "Meeting-Protokoll-Bot",
           "tagline": "Vom einstündigen Call zum strukturierten Protokoll",
           "problem": "Notizen sind unvollständig, Action Items gehen verloren, und es gibt kein durchsuchbares Protokoll der Entscheidungen.",
-          "solution": "Aufnahme hochladen: Sie wird transkribiert, zusammengefasst und in klare Entscheidungen und zugewiesene Action Items verwandelt, dann verteilt und archiviert.",
-          "result": "Ein einstündiges Meeting wird in etwa zwei Minuten zum strukturierten Protokoll.",
+          "solution": "Aufnahme hochladen: Sie wird transkribiert, zusammengefasst und in klare Entscheidungen und zugewiesene Action Items verwandelt, dann per E-Mail verteilt.",
+          "result": "Die Live-Demo zeigt derzeit ein Beispielprotokoll, weil der Transkriptionsdienst auf dem Demo-Server nicht läuft. Der Workflow zum Herunterladen transkribiert mit Whisper.",
           "tags": [
             "Transkription",
             "Zusammenfassung",
@@ -814,13 +806,13 @@
         },
         "excel": {
           "title": "Excel-Retter",
-          "tagline": "Vom Tabellen-Chaos zum sauberen System",
+          "tagline": "Vom Tabellen-Chaos zur sauberen Liste",
           "problem": "Kritische Prozesse laufen auf fragilen Tabellen: manuelle Eingabe, Versions-Chaos, stille Formelfehler und keine Validierung.",
-          "solution": "Der Workflow analysiert Ihre Tabelle, schlägt ein sauberes Schema vor und bereinigt, standardisiert und validiert die Daten auf dem Weg in ein echtes System.",
-          "result": "Aus unsauberen, zusammenkopierten Tabellen wird ein strukturierter, validierter Datensatz, dem Sie vertrauen können.",
+          "solution": "Der Workflow bereinigt Ihre Zeilen: Er kürzt und vereinheitlicht Felder, normalisiert E-Mail-Adressen und Telefonnummern, entfernt Dubletten auch bei kleinen Abweichungen und gibt eine saubere CSV mit einer Liste aller Änderungen zurück.",
+          "result": "Aus unsauberen, zusammenkopierten Tabellen wird ein sauberer Datensatz, jede Änderung zum Nachprüfen aufgelistet.",
           "tags": [
-            "Datenmigration",
-            "Schema-Erkennung",
+            "Datenbereinigung",
+            "Dubletten",
             "Validierung"
           ]
         },

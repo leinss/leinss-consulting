@@ -12,7 +12,7 @@ alternateSlug: "haeufige-automatisierungsfehler"
 
 > **Short answer:** Most automation projects fail for planning reasons, not technical ones. The six that catch people out: automating a broken process, starting too big, having no owner, ignoring edge cases, running with no monitoring, and over-engineering. Fix a bad process before you automate it, ship one small win first, and give it an owner.
 
-I've watched plenty of automation projects stall or quietly rot. The pattern is almost always the same: the tech worked, the planning didn't. Here are the six mistakes I see most, and what to do instead.
+Here are six common automation mistakes, and what to do instead.
 
 ## The six mistakes at a glance
 
