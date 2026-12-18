@@ -1,6 +1,7 @@
 ---
 import config from '../assets/config.ts';
 import DemoLeadGate from './DemoLeadGate.astro';
+import DemoConsent from './DemoConsent.astro';
 
 interface Props {
   lang?: 'de' | 'en';
@@ -117,6 +118,8 @@ const t = {
     </div>
 
     <p id="blitz-error" class="hidden text-sm text-red-600 dark:text-red-400"></p>
+
+    <DemoConsent lang={lang} id="blitz" />
 
     <button type="submit" id="blitz-submit" class="w-full btn-secondary py-3 font-semibold">
       {t.submit}

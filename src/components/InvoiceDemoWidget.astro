@@ -1,5 +1,6 @@
 ---
 import DemoLeadGate from './DemoLeadGate.astro';
+import DemoConsent from './DemoConsent.astro';
 
 interface Props {
   lang?: 'de' | 'en';
@@ -76,6 +77,8 @@ const t = {
     </div>
 
     <p id="invoice-error" class="hidden text-sm text-red-600 dark:text-red-400"></p>
+
+    <DemoConsent lang={lang} id="invoice" />
 
     <button type="submit" id="invoice-submit" disabled
       class="w-full btn-secondary py-3 font-semibold opacity-50 cursor-not-allowed transition-all">
@@ -198,16 +201,18 @@ const t = {
     });
   }
 
-  // Lazily load pdf.js from CDN and render the first page to a PNG data string
+  // Lazily load pdf.js and render the first page to a PNG data string
   // (base64 without the data-URL prefix). Keeps the widget image-only on the
-  // wire while accepting PDF uploads.
+  // wire while accepting PDF uploads. The two files are served from this site
+  // (public/vendor/pdfjs/, copied from the npm tarball of pdfjs-dist) so a
+  // PDF upload sends no request to a third-party CDN.
   let pdfjsPromise = null;
   function loadPdfjs() {
     if (pdfjsPromise) return pdfjsPromise;
-    const V = '4.4.168';
-    pdfjsPromise = import(`https://cdn.jsdelivr.net/npm/pdfjs-dist@${V}/build/pdf.min.mjs`).then((mod) => {
+    const base = '/vendor/pdfjs/4.4.168';
+    pdfjsPromise = import(/* @vite-ignore */ `${base}/pdf.min.mjs`).then((mod) => {
       const pdfjs = mod.default || mod;
-      pdfjs.GlobalWorkerOptions.workerSrc = `https://cdn.jsdelivr.net/npm/pdfjs-dist@${V}/build/pdf.worker.min.mjs`;
+      pdfjs.GlobalWorkerOptions.workerSrc = `${base}/pdf.worker.min.mjs`;
       return pdfjs;
     });
     return pdfjsPromise;

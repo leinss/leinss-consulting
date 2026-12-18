@@ -1,6 +1,7 @@
 ---
 import config from '../assets/config.ts';
 import DemoLeadGate from './DemoLeadGate.astro';
+import DemoConsent from './DemoConsent.astro';
 
 interface Props {
   lang?: 'de' | 'en';
@@ -105,6 +106,7 @@ const t = {
       </button>
     </div>
     <p id="faq-error" class="hidden mt-2 text-sm text-red-600 dark:text-red-400"></p>
+    <div class="mt-3"><DemoConsent lang={lang} id="faq" /></div>
   </div>
 
   <div id="faq-loading" class="hidden mt-6 text-center py-8">
@@ -169,6 +171,7 @@ const t = {
 
 <script define:vars={{ WEBHOOK_URL, t, lang, calUrl, SAMPLE, TIMEOUT_MS }}>
   const questionInput = document.getElementById('faq-question');
+  const consentEl = document.getElementById('faq-consent');
   const submitBtn = document.getElementById('faq-submit');
   const errorEl = document.getElementById('faq-error');
   const inputArea = document.getElementById('faq-input-area');
@@ -278,6 +281,8 @@ const t = {
   async function submitQuestion() {
     const question = questionInput.value.trim();
     if (!question) { showError(t.errorEmpty); return; }
+    // No <form> here, so the required checkbox does not block by itself.
+    if (!consentEl.checked) { consentEl.reportValidity(); consentEl.focus(); return; }
     lastQuestion = question;
 
     errorEl.classList.add('hidden');
