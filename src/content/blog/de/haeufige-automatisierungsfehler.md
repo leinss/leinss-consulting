@@ -12,7 +12,7 @@ alternateSlug: "common-automation-mistakes"
 
 > **Kurz gesagt:** Die meisten Automatisierungsprojekte scheitern an der Planung, nicht an der Technik. Diese sechs Fehler kosten am häufigsten Kopf: einen kaputten Prozess automatisieren, zu groß anfangen, keinen Verantwortlichen haben, Randfälle ignorieren, ohne Monitoring laufen und über-engineeren. Reparieren Sie einen schlechten Prozess, bevor Sie ihn automatisieren, liefern Sie zuerst einen kleinen Erfolg und geben Sie ihm einen Besitzer.
 
-Ich habe genug Automatisierungsprojekte stocken oder still verrotten sehen. Das Muster ist fast immer gleich: Die Technik lief, die Planung nicht. Hier sind die sechs Fehler, die mir am häufigsten begegnen, und was Sie stattdessen tun.
+Hier sind sechs häufige Fehler bei der Automatisierung, und was Sie stattdessen tun.
 
 ## Die sechs Fehler auf einen Blick
 

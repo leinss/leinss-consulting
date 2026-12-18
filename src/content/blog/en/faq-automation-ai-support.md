@@ -38,18 +38,18 @@ The process runs in four steps:
 
 ```
 Customer asks a question
-    │
-    ▼
+    |
+    v
 Search the knowledge base
 for the best-matching entries
-    │
-    ▼
+    |
+    v
 The model formulates a reply
 based only on the retrieved sources
-    │
-    ├── Good matches ──→ Send reply directly
-    │
-    └── Nothing matches ──→ Escalate to a human
+    |
+    |-- Good matches --→ Send reply directly
+    |
+    `-- Nothing matches --→ Say so, flag for a human
 ```
 
 **How the search works is a decision worth understanding, because it is the part people assume.** The textbook approach is embeddings: every question and every knowledge entry becomes a numeric vector, similar meanings produce similar numbers, and the system can tell that "When are you open?" and "Weekend opening hours?" are the same question. That is what the downloadable workflow does, and it is the right default for a large or multilingual corpus.
@@ -62,9 +62,11 @@ Start with full-text search. Move to embeddings when you can show it is missing 
 
 Not every question is clear-cut. What happens when the AI is uncertain?
 
-For each reply, the assistant scores how well the retrieved knowledge entries match the incoming question. If nothing clears the bar, the request isn't answered automatically: it's escalated: to a human, a ticketing system, or a defined fallback address.
+For each reply, the assistant scores how well the retrieved knowledge entries match the incoming question. If nothing clears the bar, the reply is marked for escalation and says so. On the demo that is where it stops; in a build for you, that flag opens a ticket or forwards the question to a person.
 
-The case that decides whether an assistant is trustworthy is the question your corpus cannot answer. Handled badly it produces an empty response, or worse, a confident invention. In this build the search returning nothing is a real branch: the model is handed no context, and it says so and points at a human. That path is worth testing first, before the happy one. Ask it something you know is not in the knowledge base and watch what comes back.
+The case that decides whether an assistant is trustworthy is the question your corpus cannot answer. Handled badly it produces an empty response, or worse, a confident invention.
+
+In this build the search returning nothing is a real branch: the model is handed no context, and it says so and points at a human. That path is worth testing first, before the happy one. Ask it something you know is not in the knowledge base and watch what comes back.
 
 ## Demo: Try the FAQ Assistant
 
@@ -89,8 +91,8 @@ The part that does not show up in a table: out of hours. A question answered at 
 
 Support requests can contain sensitive information. Transparency isn't optional here:
 
-- **Where the knowledge base sits**: on the demo instance it is a Postgres database on my own hardware in Germany. In a build for you it sits wherever you decide, and Postgres means you can take it with you.
-- **Where the question goes**: to whichever model the workflow calls. The demo on this page sends it to Kimi (Moonshot); the downloadable workflow is wired to Claude (Anthropic); a self-hosted model sends it nowhere. If the questions your customers ask are sensitive, that choice is the whole GDPR conversation, so make it before you build, not after.
+- **Where the knowledge base sits**: on the demo instance it is a Postgres database on a rented server I run myself. In a build for you it sits wherever you decide, and Postgres means you can take it with you.
+- **Where the question goes**: to whichever model the workflow calls. The demo on this page sends it to Kimi (Moonshot); the downloadable workflow calls Kimi too, for the embedding and the answer; a self-hosted model sends it nowhere. If the questions your customers ask are sensitive, that choice is the whole GDPR conversation, so make it before you build, not after.
 - **Retention is a setting**: n8n keeps execution data until you tell it not to, so configure pruning rather than assuming a question disappears once the reply is sent.
 - **Contracts**: whichever provider you pick, get the data processing agreement, and read what they say about training on your inputs. Do not take a blog post's word for it, including this one.
 - **Full control over the knowledge base**: you maintain what the assistant knows. No black-box behaviour: you see every entry and can change or remove it at any time.
@@ -99,7 +101,7 @@ Support requests can contain sensitive information. Transparency isn't optional 
 
 The FAQ Assistant is not an off-the-shelf product, it adapts to your operation:
 
-- **Your own knowledge base**: whether it's an FAQ document, a Notion page, or existing help text, the ingestion workflow handles all common formats.
+- **Your own knowledge base**: the ingestion workflow takes your FAQ as text, so an FAQ document, a Notion page or existing help text works once exported as text.
 - **Channel choice**: integrate into a chat widget on your website, an email inbox, or Slack, wherever your customers write to you.
 - **Escalation routing**: low-confidence requests land directly in your ticketing system (Freshdesk, Linear, Jira, whatever you use).
 - **Tone and style**: a short prompt document is enough for the AI to match how you write.

@@ -1,6 +1,6 @@
 ---
 title: "Fallstudie: Drei Anwendungen auf Daten, die mir nicht gehören"
-description: "Neun Monate Umbau von Produkt-, Shop- und Eventsystemen eines Filialhändlers, dessen Datenwahrheit in einem Kassensystem und einer Supply-Chain-Plattform fremder Eigentümer liegt. Was kaputtging, und was ich deshalb geändert habe."
+description: "Acht Monate Umbau von Produkt-, Shop- und Eventsystemen eines Filialhändlers, dessen Datenwahrheit in einem Kassensystem und einer Supply-Chain-Plattform fremder Eigentümer liegt. Was kaputtging, und was ich deshalb geändert habe."
 pubDate: 2026-08-14
 heroImage: "/images/blog/case-study-ecommerce.png"
 category: case-study
@@ -10,7 +10,7 @@ lang: de
 alternateSlug: "case-study-multi-branch-retail-platform"
 ---
 
-> **Kurz gesagt:** Ein Händler mit regulierten Konsumgütern, mehreren Filialen und einem Lager hatte ein Kassensystem mit eingeschränkter Dateneingabe, eine Website ohne Verbindung zur Kasse und zum Shop, keinen verlässlichen Abgleich und keine Möglichkeit zu erkennen, wenn beide Seiten auseinanderliefen. In neun Monaten habe ich darauf drei Anwendungen gebaut (eine Produktverwaltung fürs Backoffice, den Kundenshop und eine Eventseite) plus die Anbindung an eine Supply-Chain-Plattform, die jemand anderem gehört. Der schwierige Teil waren nie die Anwendungen. Es war, auf Daten korrekt zu sein, die ich nicht kontrolliere.
+> **Kurz gesagt:** Ein Händler mit mehreren Filialen und einem Lager hatte ein Kassensystem mit eingeschränkter Dateneingabe, eine Website ohne Verbindung zur Kasse und zum Shop, keinen verlässlichen Abgleich und keine Möglichkeit zu erkennen, wenn beide Seiten auseinanderliefen. In acht Monaten habe ich darauf drei Anwendungen gebaut (eine Produktverwaltung fürs Backoffice, den Kundenshop und eine Eventseite) plus die Anbindung an eine Supply-Chain-Plattform, die jemand anderem gehört. Der schwierige Teil waren nie die Anwendungen. Es war, auf Daten korrekt zu sein, die ich nicht kontrolliere.
 
 > **Zu den Details:** Der Kunde wird nicht genannt, seine Anbieter auch nicht. Alles Technische unten ist real und stammt aus der Arbeit; die Zahlen sind aus den Repositories gezählt, nicht geschätzt.
 
@@ -22,7 +22,7 @@ Es gab keine Drift-Erkennung. Genau das wird unterschätzt. Dass zwei Systeme si
 
 ## Was ich gebaut habe
 
-Drei Anwendungen, alle produktiv:
+Drei Anwendungen:
 
 | | Aufgabe |
 |---|---|
@@ -32,7 +32,7 @@ Drei Anwendungen, alle produktiv:
 
 Dazu die Anbindung an ein **fremd betriebenes Supply-Chain-System**: Lagerbewegungen, FIFO-Chargenverfolgung, Bestände je Filiale und Lager. Dort arbeite ich über einen Staging-Branch zu; der Maintainer übernimmt nach Produktion. Diese Einschränkung hat das Design stärker geprägt als alles andere, und die nächsten beiden Abschnitte zeigen, warum.
 
-Durchgehend Postgres mit Row-Level Security, Objektspeicher für Produktbilder und Continuous Deployment. Rund **1.067 Commits** über die drei Anwendungen, die mir gehören, in neun Monaten. Alle drei sind live.
+Durchgehend Postgres mit Row-Level Security, Objektspeicher für Produktbilder und Continuous Deployment. Rund **1.067 Commits** über die drei Anwendungen, die ich gebaut habe, in acht Monaten.
 
 ## Die Entwurfsentscheidung, die sich ausgezahlt hat: keine gespeicherten Drift-Flags
 
@@ -74,7 +74,7 @@ Wenn Sie aus diesem Projekt eine Gewohnheit übernehmen, dann diese: **Klären S
 
 ## Was das für Sie als Auftraggeber bedeutet
 
-Integrationsarbeit wird meist so verkauft, als gehörten die Systeme Ihnen. Meistens tun sie das nicht. Da ist eine Kasse, die die Mitarbeiter nicht hergeben, eine Lieferantenplattform mit eigenem Maintainer und eigenem Releaseplan, und eine Website, die der Cousin von jemandem gebaut hat. Kontrollieren können Sie Ihre eigene Ebene, und den Unterschied macht diese Disziplin:
+Integrationsarbeit wird meist so verkauft, als gehörten die Systeme Ihnen. Meistens tun sie das nicht. Da ist eine Kasse, die die Mitarbeiter nicht hergeben, und eine Lieferantenplattform mit eigenem Maintainer und eigenem Releaseplan. Kontrollieren können Sie Ihre eigene Ebene, und den Unterschied macht diese Disziplin:
 
 - **Gehen Sie davon aus, dass die Quelle sich selbst widerspricht,** und machen Sie den Widerspruch sichtbar, statt ihn still in Ihre Daten sickern zu lassen.
 - **Speichern Sie keine Schlussfolgerungen über fremde Daten.** Berechnen Sie sie, wenn Sie sie brauchen: sonst pflegen Sie einen Cache von Tatsachen, die still falsch geworden sind.

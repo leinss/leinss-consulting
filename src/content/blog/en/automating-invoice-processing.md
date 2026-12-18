@@ -4,7 +4,7 @@ description: "How to turn invoice typing into invoice checking with n8n and a vi
 pubDate: 2026-04-20
 heroImage: "/images/blog/invoice-automation.png"
 category: documents
-tags: ["invoices", "ai", "n8n", "automation", "reference-build"]
+tags: ["invoices", "ai", "n8n", "automation"]
 draft: false
 lang: en
 alternateSlug: "rechnungsverarbeitung-automatisieren"
@@ -35,7 +35,7 @@ The typical invoice workflow looks like this:
 4. Rename and file the document
 5. Optional: Trigger approval workflow
 
-With 50 invoices per month, that's easily **4-8 hours** of repetitive work.
+At five to ten minutes per invoice, 50 invoices a month are **4 to 8 hours** of repetitive work.
 
 ## How does AI extract data from an invoice?
 
@@ -81,7 +81,7 @@ Data is transferred to your system: whether that's QuickBooks, Xero, or a Google
 
 The number that decides whether this pays is your **touchless rate**: the share of invoices that go from inbox to accounting system with nobody correcting a field. At a high touchless rate the arithmetic is obvious. At a low one you have added an API bill to a job someone is still doing by hand.
 
-That is a measurement, not an estimate, and the [reference build](/en/blog/case-study-invoice-processing/) explains how to take it. Anyone quoting you a payback period before they have seen your invoices is guessing.
+That is a measurement, not an estimate: run a month of real invoices through the pipeline with every result reviewed, and count. Anyone quoting you a payback period before they have seen your invoices is guessing.
 
 ## Data Privacy & Compliance
 
@@ -110,11 +110,7 @@ For implementation, I use:
 - **A vision model**: Claude in the downloadable workflow, Kimi on the demo instance, or a local model where nothing may leave the building. The workflow shape is identical; it is a URL and an auth header.
 - **Webhook/IMAP**: Trigger for incoming invoices
 
-The workflow is downloadable from the [reference build](/en/blog/case-study-invoice-processing/): import it and read every node.
-
-## See the whole build
-
-**[Reference Build: AI-Powered Invoice Processing](/en/blog/case-study-invoice-processing/)** covers the full pipeline: intake, extraction, validation rules, DATEV export, and the n8n workflow to download. It is written up as an architecture you can inspect and carries no client figures.
+A starter workflow is available to download: [n8n-invoice-cloud.json](/workflows/n8n-invoice-cloud.json). It is written by hand, wired to Claude, and smaller than the workflow behind the demo. Import it and read every node.
 
 ## Next Steps
 
