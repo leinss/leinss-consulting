@@ -1,6 +1,6 @@
 ---
 title: "Case Study: Three Applications on Data I Did Not Own"
-description: "Nine months rebuilding the product, storefront and events systems for a multi-branch retailer whose source of truth lives in a point-of-sale system and a supply-chain platform owned by other people. What broke, and what I changed because of it."
+description: "Eight months building the product, storefront and events systems for a multi-branch retailer whose source of truth lives in a point-of-sale system and a supply-chain platform owned by other people. What broke, and what I changed because of it."
 pubDate: 2026-08-14
 heroImage: "/images/blog/case-study-ecommerce.png"
 category: case-study
@@ -10,7 +10,7 @@ lang: en
 alternateSlug: "fallstudie-multi-filial-handelsplattform"
 ---
 
-> **Short answer:** A regulated consumer-goods retailer running several branches and a warehouse had a point-of-sale system with limited data entry, a website disconnected from both the POS and the storefront, no reliable sync, and no way to tell when the two disagreed. Over nine months I built three applications on top of it (a back-office product manager, the customer storefront, and an events site) plus the integration into a supply-chain platform owned by someone else. The hard part was never the applications. It was being correct on data I could not control.
+> **Short answer:** A retailer running several branches and a warehouse had a point-of-sale system with limited data entry, a website disconnected from both the POS and the storefront, no reliable sync, and no way to tell when the two disagreed. Over eight months I built three applications on top of it (a back-office product manager, the customer storefront, and an events site) plus the integration into a supply-chain platform owned by someone else. The hard part was never the applications. It was being correct on data I could not control.
 
 > **On specifics:** the client is not named and neither are their vendors. Everything technical below is real and comes from the work; the figures are counted from the repositories, not estimated.
 
@@ -22,7 +22,7 @@ There was no drift detection. That is the part people underestimate. Two systems
 
 ## What I built
 
-Three applications, all in production:
+Three applications:
 
 | | What it does |
 |---|---|
@@ -32,7 +32,7 @@ Three applications, all in production:
 
 Plus the integration with a **separately owned supply-chain system**: inventory movements, FIFO lot tracking, per-branch and warehouse stock. I contribute to that one through a staging branch; its maintainer promotes to production. That constraint shaped more of the design than anything else, and the next two sections are why.
 
-Postgres throughout, with row-level security, object storage for product media, and continuous deployment. Roughly **1,067 commits** across the three applications I own, over nine months. All three are live.
+Postgres throughout, with row-level security, object storage for product media, and continuous deployment. Roughly **1,067 commits** across the three applications I built, over eight months.
 
 ## The design decision that paid off: no stored drift flags
 
@@ -74,7 +74,7 @@ If there is one habit worth stealing from this project, it is that one: **after 
 
 ## What this changes if you are the one buying
 
-Most integration work is sold as if the systems were yours. Usually they are not. There is a POS the staff will not give up, a supplier platform with its own maintainer and its own release schedule, and a website somebody's cousin built. What you can actually control is your own layer, and the discipline that makes the difference is:
+Most integration work is sold as if the systems were yours. Usually they are not. There is a POS the staff will not give up, and a supplier platform with its own maintainer and its own release schedule. What you can actually control is your own layer, and the discipline that makes the difference is:
 
 - **Assume the upstream will contradict itself,** and make the contradiction visible instead of letting it settle silently into your data.
 - **Do not store conclusions about someone else's data.** Compute them when you need them, or you will be maintaining a cache of facts that quietly went false.

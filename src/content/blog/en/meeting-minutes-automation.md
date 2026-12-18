@@ -1,6 +1,6 @@
 ---
 title: "Never Write Meeting Notes Again: AI Automation for Meeting Documentation"
-description: "A 1-hour meeting generates 20 minutes of follow-up work: writing notes, distributing them, logging tasks. With n8n, Whisper, and Claude, a workflow does it while the meeting is still fresh."
+description: "The follow-up after a meeting (writing notes, distributing them, logging tasks) adds up. With n8n, Whisper, and Claude, a workflow does it while the meeting is still fresh."
 pubDate: 2026-05-06
 category: automation
 tags: ["meeting", "minutes", "transcription", "n8n", "ai", "whisper"]
@@ -14,7 +14,7 @@ alternateSlug: "meeting-protokoll-automatisieren"
 
 > **What this is:** the workflow, written up so you can judge the engineering, with the n8n JSON to download and import. The widget on the [demos page](/en/projects/) does **not** currently transcribe: it needs a transcription service that is not deployed on the machine hosting the demos, so it returns a sample summary instead. The other demos are live. I would rather tell you that than have you find out by uploading a file.
 
-A 1-hour meeting generates 20-30 minutes of follow-up work: writing the notes, formatting them, sending them to all attendees, logging action items in the project manager. Who does all that? Usually the person who already has too much on their plate.
+Say a 1-hour meeting leaves 20 to 30 minutes of follow-up work: writing the notes, formatting them, sending them to all attendees, logging action items in the project manager. Who does all that? Usually the person who already has too much on their plate.
 
 And what happens 48 hours later? Nobody read the notes. Action items sit untouched. In the next meeting, everything repeats.
 
@@ -161,7 +161,7 @@ At 10 hours of meeting audio a week, the running cost is two line items and a se
 | Claude API | Per summary, driven by transcript length: a 60-minute meeting is a few thousand tokens in, a few hundred out |
 | n8n (self-hosted) | €0 beyond the server |
 
-I have deliberately not put euro figures in that table. Both providers have changed their prices more than once since this workflow was built, and a stale number that flatters the case is worse than no number.
+I have deliberately not put euro figures in that table. Prices change, and a stale number that flatters the case is worse than no number.
 
 ## Download the Workflow
 

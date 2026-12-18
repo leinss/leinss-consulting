@@ -71,14 +71,16 @@ const alternateHref = "/de/blog/"
           >
             Articles ({articleCount})
           </button>
-          <button
-            data-filter="reference-build"
-            class="filter-tab px-4 py-2 rounded-full text-sm font-medium transition-all"
-            role="tab"
-            aria-selected="false"
-          >
-            Reference Builds ({referenceBuildCount})
-          </button>
+          {referenceBuildCount > 0 && (
+            <button
+              data-filter="reference-build"
+              class="filter-tab px-4 py-2 rounded-full text-sm font-medium transition-all"
+              role="tab"
+              aria-selected="false"
+            >
+              Reference Builds ({referenceBuildCount})
+            </button>
+          )}
           <button
             data-filter="case-study"
             class="filter-tab px-4 py-2 rounded-full text-sm font-medium transition-all"

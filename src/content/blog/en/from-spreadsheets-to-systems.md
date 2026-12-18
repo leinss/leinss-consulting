@@ -65,7 +65,9 @@ Test it with sample data or your own. This is one of several [document & data wo
   - headers, cleaned_rows, changes, stats
 ```
 
-The key: the model is pinned by its system prompt to return a JSON object and nothing else, and a code node parses that and fails loudly if the shape is wrong. This is what makes the output usable no matter how many special characters are in the data. The demo instance runs Kimi k2.5 in JSON mode; the same workflow works against Claude with tool-use, which enforces the shape at the API rather than in the prompt.
+The key: the model is pinned by its system prompt to return a JSON object and nothing else, and a code node parses that and fails loudly if the shape is wrong. This is what makes the output usable no matter how many special characters are in the data.
+
+The demo instance runs Kimi k2.5 in JSON mode; the same workflow works against Claude with tool-use, which enforces the shape at the API rather than in the prompt.
 
 ## Where the time goes
 
@@ -107,7 +109,7 @@ If you're interested in the implementation details: which rules belong in a prom
 
 → **[How I clean messy spreadsheets with an LLM and n8n](https://leinss.xyz/blog/en/spreadsheet-cleaning-technical/)** *(leinss.xyz)*
 
-Related reading: the [multi-platform inventory sync reference build](/en/blog/case-study-ecommerce-sync/), which is the same problem at four-system scale.
+Related reading: [three applications on data I did not own](/en/blog/case-study-multi-branch-retail-platform/), a case study on keeping data correct across systems someone else controls.
 
 ---
 

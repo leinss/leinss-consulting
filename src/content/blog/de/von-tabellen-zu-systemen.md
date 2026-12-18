@@ -107,7 +107,7 @@ Wenn Sie die Implementierungsdetails interessieren: welche Regeln in einen Promp
 
 → **[Wie ich unordentliche Tabellen mit einem LLM und n8n bereinige](https://leinss.xyz/blog/de/spreadsheet-cleaning-technical/)** *(leinss.xyz)*
 
-Zum Weiterlesen: der [Referenz-Build zum Multi-Plattform-Bestandsabgleich](/de/blog/fallstudie-ecommerce-sync/), dasselbe Problem im Maßstab von vier Systemen.
+Zum Weiterlesen: [drei Anwendungen auf Daten, die mir nicht gehören](/de/blog/fallstudie-multi-filial-handelsplattform/), eine Fallstudie darüber, Daten über fremde Systeme hinweg korrekt zu halten.
 
 ---
 

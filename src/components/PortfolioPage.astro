@@ -74,11 +74,11 @@ const projects = [
   },
 ]
 
-// Case-study posts rendered with the standard BlogCard.
+// Real client work (category "case-study") rendered with the standard BlogCard.
 const caseStudies = (
   await getCollection(
     "blog",
-    ({ data }) => data.lang === lang && !data.draft && data.category === "reference-build",
+    ({ data }) => data.lang === lang && !data.draft && data.category === "case-study",
   )
 ).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 ---
@@ -167,14 +167,11 @@ const caseStudies = (
               </li>
             ))}
           </ul>
-          <p class="mt-6 text-sm text-secondary-700 dark:text-secondary-400">
-            {p.workflows_note}
-          </p>
         </div>
       </div>
     </section>
 
-    <!-- Reference builds -->
+    <!-- Client work -->
     {caseStudies.length > 0 && (
       <section class="pb-16">
         <div class="container-custom">
@@ -186,7 +183,7 @@ const caseStudies = (
               {p.case_studies_subtitle}
             </p>
           </div>
-          <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+          <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {caseStudies.map((post) => <BlogCard post={post} lang={lang} />)}
           </div>
         </div>

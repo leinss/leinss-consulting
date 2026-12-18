@@ -4,7 +4,7 @@ description: "Wie Sie mit n8n und einem Vision-Modell aus Rechnungen abtippen ei
 pubDate: 2026-04-20
 heroImage: "/images/blog/invoice-automation.png"
 category: documents
-tags: ["rechnungen", "ki", "n8n", "automatisierung", "referenz-build"]
+tags: ["rechnungen", "ki", "n8n", "automatisierung"]
 draft: false
 lang: de
 alternateSlug: "automating-invoice-processing"
@@ -35,7 +35,7 @@ Die typische Rechnungsverarbeitung sieht so aus:
 4. Datei umbenennen und ablegen
 5. Optional: Freigabe-Workflow anstoßen
 
-Bei 50 Rechnungen pro Monat sind das schnell **4-8 Stunden** repetitive Arbeit.
+Bei fünf bis zehn Minuten pro Rechnung sind 50 Rechnungen im Monat **4 bis 8 Stunden** repetitive Arbeit.
 
 ## Wie liest die KI eine Rechnung aus?
 
@@ -81,7 +81,7 @@ Daten werden in Ihr System übertragen: sei es DATEV, Lexware, oder eine Google 
 
 Die Zahl, die entscheidet, ob sich das rechnet, ist Ihre **Durchlaufquote**: der Anteil der Rechnungen, die vom Posteingang bis ins Buchhaltungssystem laufen, ohne dass jemand ein Feld korrigiert. Ist sie hoch, ist die Rechnung offensichtlich. Ist sie niedrig, haben Sie einer Arbeit, die weiterhin von Hand passiert, eine API-Rechnung hinzugefügt.
 
-Das ist eine Messung, keine Schätzung, und der [Referenz-Build](/de/blog/fallstudie-rechnungsverarbeitung/) erklärt, wie Sie sie nehmen. Wer Ihnen eine Amortisationszeit nennt, bevor er Ihre Rechnungen gesehen hat, rät.
+Das ist eine Messung, keine Schätzung: Lassen Sie einen Monat echter Rechnungen durch die Pipeline laufen, prüfen Sie jedes Ergebnis und zählen Sie. Wer Ihnen eine Amortisationszeit nennt, bevor er Ihre Rechnungen gesehen hat, rät.
 
 ## DSGVO-Konformität
 
@@ -110,11 +110,7 @@ Für die Implementierung verwende ich:
 - **Ein Vision-Modell**: Claude im Workflow zum Herunterladen, Kimi auf der Demo-Instanz, oder ein lokales Modell, wenn nichts das Haus verlassen darf. Die Form des Workflows ist identisch; es sind eine URL und ein Auth-Header.
 - **Webhook/IMAP**: Trigger für eingehende Rechnungen
 
-Den Workflow gibt es beim [Referenz-Build](/de/blog/fallstudie-rechnungsverarbeitung/) zum Herunterladen: importieren und jeden Node lesen.
-
-## Der ganze Aufbau
-
-**[Referenz-Build: KI-gestützte Rechnungsverarbeitung](/de/blog/fallstudie-rechnungsverarbeitung/)** deckt die vollständige Pipeline ab: Eingang, Extraktion, Validierungsregeln, DATEV-Export und der n8n-Workflow zum Herunterladen. Er ist als nachprüfbare Architektur geschrieben und enthält keine Kundenzahlen.
+Einen Starter-Workflow gibt es zum Herunterladen: [n8n-invoice-cloud.json](/workflows/n8n-invoice-cloud.json). Er ist von Hand geschrieben, an Claude angebunden und kleiner als der Workflow hinter der Demo. Importieren und jeden Node lesen.
 
 ## Nächste Schritte
 

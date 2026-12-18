@@ -2,9 +2,6 @@ import { getImage } from "astro:assets"
 
 // Optimized blog hero images. Single source of truth shared by BlogCard.astro
 // (card thumbnails) and the blog [slug].astro routes (per-post OG images).
-import caseStudyCrm from "./images/blog/case-study-crm.png"
-import caseStudyInvoice from "./images/blog/case-study-invoice.png"
-import caseStudySupport from "./images/blog/case-study-support.png"
 import caseStudyEcommerce from "./images/blog/case-study-ecommerce.png"
 import invoiceAutomation from "./images/blog/invoice-automation.png"
 import communicationAutomation from "./images/blog/communication-automation.png"
@@ -16,9 +13,6 @@ import faqAutomation from "./images/blog/faq-automation.png"
 // Map the `heroImage` front-matter strings (public-style paths) to the imported,
 // build-optimized assets.
 export const blogImages: Record<string, ImageMetadata> = {
-  "/images/blog/case-study-crm.png": caseStudyCrm,
-  "/images/blog/case-study-invoice.png": caseStudyInvoice,
-  "/images/blog/case-study-support.png": caseStudySupport,
   "/images/blog/case-study-ecommerce.png": caseStudyEcommerce,
   "/images/blog/invoice-automation.png": invoiceAutomation,
   "/images/blog/communication-automation.png": communicationAutomation,
