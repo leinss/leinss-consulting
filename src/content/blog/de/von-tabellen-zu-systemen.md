@@ -65,7 +65,7 @@ Testen Sie es mit Beispieldaten oder Ihren eigenen. Das ist einer von mehreren [
   - headers, cleaned_rows, changes, stats
 ```
 
-Der Clou: Das Modell ist per System-Prompt darauf festgelegt, ein JSON-Objekt und sonst nichts zurückzugeben, und ein Code-Node parst das und scheitert laut, wenn die Form nicht stimmt. Das macht die Ausgabe brauchbar, egal wie viele Sonderzeichen in den Daten stecken. Die Demo-Instanz nutzt Kimi k2.5 im JSON-Modus; derselbe Workflow läuft gegen Claude mit Tool-Use, das die Form an der API erzwingt statt im Prompt.
+Der Clou: Das Modell ist per System-Prompt darauf festgelegt, ein JSON-Objekt und sonst nichts zurückzugeben, und ein Code-Node parst das und scheitert laut, wenn die Form nicht stimmt. Das macht die Ausgabe brauchbar, egal wie viele Sonderzeichen in den Daten stecken. Die Demo-Instanz nutzt Kimi K3.1 Pro; derselbe Workflow läuft gegen Claude mit Tool-Use, das die Form an der API erzwingt statt im Prompt.
 
 ## Wohin die Zeit geht
 

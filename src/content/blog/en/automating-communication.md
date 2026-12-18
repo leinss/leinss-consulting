@@ -106,9 +106,9 @@ New customers need consistent guidance in their first few weeks. An automated se
 ### Post-Meeting Follow-ups
 Automatically send a summary after a consultation, follow up after 7 days, offer an update meeting after 30 days, this feels attentive without consuming bandwidth.
 
-## The Technical Stack: n8n + Kimi K2
+## The Technical Stack: n8n + Kimi
 
-The workflow runs on [n8n](https://n8n.io) and uses the Moonshot Kimi K2 API for AI components. The setup:
+The workflow runs on [n8n](https://n8n.io) and uses the Kimi API from Moonshot AI (model K3.1 Pro) for AI components. The setup:
 
 1. **Webhook** receives form submission
 2. **Validation node** checks required fields
