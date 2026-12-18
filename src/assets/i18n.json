@@ -173,6 +173,14 @@
         "text": "No-code tools are where I start, not where I stop. When a workflow needs real code (batching, retries, state, custom logic), I write it as code, so it holds up in production.",
         "link_text": "Read: where n8n stops and code starts"
       },
+      "live": {
+        "title": "Try it live",
+        "text": "Run the kind of automation this page describes, with your own input.",
+        "link": "Open the demo",
+        "case_title": "See it in a real project",
+        "case_text": "Integrations depend on each client's own systems, so there is no public demo. This is a real engagement, written up without naming the client.",
+        "case_link": "Read the case study"
+      },
       "offers": {
         "eyebrow": "Fixed packages, clear scope",
         "title": "Productized packages",
@@ -588,6 +596,14 @@
         "title": "Wie ich es tatsächlich baue",
         "text": "No-Code-Tools sind mein Start, nicht mein Ende. Wenn ein Workflow echten Code braucht (Batching, Retries, Zustand, eigene Logik), schreibe ich ihn als Code, damit er im Produktivbetrieb hält.",
         "link_text": "Lesen: Wo n8n aufhört und Code anfängt"
+      },
+      "live": {
+        "title": "Live ausprobieren",
+        "text": "Testen Sie die Art von Automatisierung, um die es auf dieser Seite geht, mit Ihren eigenen Daten.",
+        "link": "Demo öffnen",
+        "case_title": "In einem echten Projekt",
+        "case_text": "Integrationen hängen an den Systemen des jeweiligen Kunden, deshalb gibt es keine öffentliche Demo. Dies ist ein echtes Mandat, beschrieben ohne den Kunden zu nennen.",
+        "case_link": "Fallstudie lesen"
       },
       "offers": {
         "eyebrow": "Feste Pakete, klarer Umfang",
