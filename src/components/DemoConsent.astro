@@ -1,0 +1,38 @@
+---
+// Consent checkbox shown above the submit button of every live demo.
+//
+// The demos send the visitor's input to the Kimi API of Moonshot AI PTE. LTD.
+// (Singapore). The EU has no adequacy decision for Singapore and the provider's
+// API terms offer no standard contractual clauses, so the transfer rests on
+// explicit consent after the risks are named (Art. 49(1)(a) GDPR). The box is
+// `required`: inside a <form> the browser blocks submission until it is ticked.
+// Widgets without a form check `#<id>-consent` themselves before sending.
+interface Props {
+  lang?: "en" | "de";
+  /** Per-demo id; the checkbox gets the DOM id `<id>-consent`. */
+  id: string;
+}
+const { lang = "de", id } = Astro.props;
+const isDE = lang === "de";
+const privacyHref = isDE ? "/de/datenschutzerklaerung/#demos" : "/en/privacy-policy/#demos";
+const t = {
+  text: isDE
+    ? "Ich willige ausdrücklich ein, dass meine Eingabe an Kimi (Moonshot AI PTE. LTD., Singapur) übermittelt wird. Risiken: Für Singapur gibt es keinen Angemessenheitsbeschluss der EU, die API-Bedingungen von Moonshot enthalten keine Standardvertragsklauseln, und Moonshot darf Eingaben zur Verbesserung seines Dienstes nutzen."
+    : "I explicitly consent to my input being sent to Kimi (Moonshot AI PTE. LTD., Singapore). Risks: the EU has no adequacy decision for Singapore, Moonshot's API terms contain no standard contractual clauses, and Moonshot may use inputs to improve its service.",
+  link: isDE ? "Details in der Datenschutzerklärung" : "Details in the privacy policy",
+};
+---
+
+<label for={`${id}-consent`} class="flex items-start gap-3 text-xs leading-relaxed text-secondary-700 dark:text-secondary-300 cursor-pointer">
+  <input
+    type="checkbox"
+    id={`${id}-consent`}
+    name="consent"
+    required
+    class="mt-0.5 h-4 w-4 shrink-0 rounded border-secondary-300 dark:border-secondary-600 accent-primary-600"
+  />
+  <span>
+    {t.text}{" "}
+    <a href={privacyHref} class="underline hover:text-primary-700 dark:hover:text-primary-400" target="_blank" rel="noopener">{t.link}</a>
+  </span>
+</label>

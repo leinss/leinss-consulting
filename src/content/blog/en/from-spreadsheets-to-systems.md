@@ -67,7 +67,7 @@ Test it with sample data or your own. This is one of several [document & data wo
 
 The key: the model is pinned by its system prompt to return a JSON object and nothing else, and a code node parses that and fails loudly if the shape is wrong. This is what makes the output usable no matter how many special characters are in the data.
 
-The demo instance runs Kimi k2.5 in JSON mode; the same workflow works against Claude with tool-use, which enforces the shape at the API rather than in the prompt.
+The demo instance runs Kimi K3.1 Pro; the same workflow works against Claude with tool-use, which enforces the shape at the API rather than in the prompt.
 
 ## Where the time goes
 
