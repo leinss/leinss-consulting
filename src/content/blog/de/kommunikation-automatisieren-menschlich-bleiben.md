@@ -106,9 +106,9 @@ Neue Kunden brauchen konsistente Begleitung in den ersten Wochen. Eine automatis
 ### Follow-up nach Gesprächen
 Nach einem Beratungsgespräch automatisch eine Zusammenfassung schicken, nach 7 Tagen nachhaken, nach 30 Tagen einen Update-Termin anbieten: das wirkt aufmerksam, kostet aber keine Bandbreite.
 
-## Die technische Basis: n8n + Kimi K2
+## Die technische Basis: n8n + Kimi
 
-Der Workflow läuft auf [n8n](https://n8n.io) und verwendet die Moonshot Kimi K2 API für die KI-Komponenten. Das Setup:
+Der Workflow läuft auf [n8n](https://n8n.io) und verwendet die Kimi-API von Moonshot AI (Modell K3.1 Pro) für die KI-Komponenten. Das Setup:
 
 1. **Webhook** empfängt Formular-Submit
 2. **Validierungs-Node** prüft Pflichtfelder

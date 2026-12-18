@@ -1,6 +1,7 @@
 ---
 import config from '../assets/config.ts';
 import DemoLeadGate from './DemoLeadGate.astro';
+import DemoConsent from './DemoConsent.astro';
 
 interface Props {
   lang?: 'de' | 'en';
@@ -11,7 +12,7 @@ const isDE = lang === 'de';
 const WEBHOOK_URL = 'https://n8n.funnel.leinss.xyz/webhook/meeting-protokoll';
 const calUrl = isDE ? config.external_links.strategy_call_de : config.external_links.strategy_call_en;
 
-// Audio upload + Whisper + LLM can run long on a cold start; abort well above the ~60 s hint.
+// Measured 2026-12-18: 14 to 23 s for a short clip, 75 s for a recording cut at 3 minutes.
 const TIMEOUT_MS = 120000;
 
 // Canned fallback shown when the live endpoint is unreachable (timeout/network/offline).
@@ -47,7 +48,7 @@ const t = {
     ? 'Laden Sie eine Audioaufnahme hoch. Der Bot transkribiert und erstellt ein strukturiertes Protokoll.'
     : 'Upload an audio recording. The bot transcribes and creates a structured summary.',
   fileLabel: isDE ? 'Audioaufnahme auswählen' : 'Select audio recording',
-  fileHint: isDE ? 'MP3, WAV, M4A, OGG · max. 25 MB' : 'MP3, WAV, M4A, OGG · max. 25 MB',
+  fileHint: isDE ? 'MP3, WAV, M4A, OGG · max. 10 MB · die ersten 3 Minuten' : 'MP3, WAV, M4A, OGG · max. 10 MB · first 3 minutes',
   titleLabel: isDE ? 'Meeting-Titel (optional)' : 'Meeting title (optional)',
   titlePlaceholder: isDE ? 'z. B. Wochentliches Team-Standup' : 'e.g. Weekly team standup',
   attendeesLabel: isDE ? 'Teilnehmer (optional, kommagetrennt)' : 'Attendees (optional, comma-separated)',
@@ -56,7 +57,7 @@ const t = {
   loading: isDE ? 'Transkribiere und analysiere...' : 'Transcribing and analyzing...',
   loadingStep1: isDE ? 'Schritt 1/2: Spracherkennung (Whisper)' : 'Step 1/2: Speech recognition (Whisper)',
   loadingStep2: isDE ? 'Schritt 2/2: Protokoll-Erstellung (KI)' : 'Step 2/2: Minutes generation (AI)',
-  loadingHint: isDE ? '~30-60 Sekunden' : '~30-60 seconds',
+  loadingHint: isDE ? '15 bis 80 Sekunden, je nach Länge der Aufnahme' : '15 to 80 seconds, depending on the length of the recording',
   resultTitle: isDE ? 'Meeting-Protokoll' : 'Meeting Minutes',
   summaryTitle: isDE ? 'Zusammenfassung' : 'Summary',
   actionsTitle: isDE ? 'Aufgaben' : 'Action Items',
@@ -66,17 +67,17 @@ const t = {
     ? 'Ihre Aufnahme geht an meine n8n-Instanz, der Text daraus an den KI-Anbieter Kimi (Moonshot AI). n8n bewahrt jeden Lauf bis zu 14 Tage auf. Bitte laden Sie nichts Vertrauliches hoch.'
     : 'Your recording goes to my n8n instance, and the text from it to the AI model provider Kimi (Moonshot AI). n8n keeps each run for up to 14 days. Please do not upload anything confidential.',
   selfHosted: isDE
-    ? 'Ihre Aufnahme läuft durch n8n auf einem gemieteten Server, den ich selbst betreibe. Die Spracherkennung läuft dort noch nicht, deshalb zeigt die Demo derzeit ein Beispielprotokoll.'
-    : 'Your recording runs through n8n on a server I rent and run myself. Speech recognition is not running there yet, so the demo currently shows a sample summary.',
-  fileTooLarge: isDE ? 'Datei zu groß. Maximal 25 MB.' : 'File too large. Maximum 25 MB.',
+    ? 'Ihre Aufnahme läuft durch n8n auf einem gemieteten Server, den ich selbst betreibe. Die Spracherkennung (Whisper) läuft auf demselben Server, die Aufnahme verlässt ihn nicht.'
+    : 'Your recording runs through n8n on a server I rent and run myself. Speech recognition (Whisper) runs on the same server, and the recording does not leave it.',
+  fileTooLarge: isDE ? 'Datei zu groß. Maximal 10 MB.' : 'File too large. Maximum 10 MB.',
   errorGeneric: isDE ? 'Verarbeitung fehlgeschlagen. Bitte erneut versuchen.' : 'Processing failed. Please try again.',
   rateLimited: isDE
     ? 'Tageslimit der Live-Demo erreicht. Bitte morgen wieder versuchen, oder direkt Kontakt aufnehmen.'
-    : 'Live-demo daily limit reached. Please try again tomorrow: or get in touch directly.',
+    : 'Live-demo daily limit reached. Please try again tomorrow, or get in touch directly.',
   tryAnother: isDE ? 'Nochmal testen' : 'Try another',
   offlineBadge: isDE
-    ? '⚡ Live-Demo gerade offline, dies ist eine Beispielausgabe.'
-    : '⚡ Live demo temporarily offline. This is sample output.',
+    ? 'Live-Demo gerade offline, dies ist eine Beispielausgabe.'
+    : 'Live demo temporarily offline. This is sample output.',
   offlineCta: isDE ? 'Live-Demo im Gespräch ansehen →' : 'See it live: book a call →',
   artifactLabel: isDE ? 'das vollständige Protokoll (.md)' : 'the full minutes (.md)',
   // File header for the downloadable take-home minutes.
@@ -84,8 +85,8 @@ const t = {
   fileSummary: isDE ? 'Zusammenfassung' : 'Summary',
   fileActions: isDE ? 'Aufgaben' : 'Action Items',
   fileFooter: isDE
-    ? 'Erstellt mit der Live-Demo auf consulting.leinss.xyz, selbst gehostetes n8n + Whisper + LLM. Workflow-Vorlage: auf Anfrage im Erstgespräch.'
-    : 'Generated with the live demo on consulting.leinss.xyz, self-hosted n8n + Whisper + LLM. Workflow blueprint: on request during the intro call.',
+    ? 'Erstellt mit der Live-Demo auf consulting.leinss.xyz: n8n und Whisper auf meinem eigenen Server, Zusammenfassung durch Kimi. Workflow-Vorlage: auf Anfrage im Erstgespräch.'
+    : 'Generated with the live demo on consulting.leinss.xyz: n8n and Whisper on my own server, summary by Kimi. Workflow blueprint: on request during the intro call.',
 };
 ---
 
@@ -126,6 +127,8 @@ const t = {
     </div>
 
     <p id="meeting-error" class="hidden text-sm text-red-600 dark:text-red-400"></p>
+
+    <DemoConsent lang={lang} id="meeting" />
 
     <button type="submit" id="meeting-submit" disabled
       class="w-full btn-secondary py-3 font-semibold opacity-50 cursor-not-allowed transition-all">
@@ -202,7 +205,7 @@ const t = {
   fileInput.addEventListener('change', () => {
     const file = fileInput.files?.[0];
     if (!file) return;
-    if (file.size > 25 * 1024 * 1024) {
+    if (file.size > 10 * 1024 * 1024) {
       showError(t.fileTooLarge);
       fileInput.value = '';
       return;
