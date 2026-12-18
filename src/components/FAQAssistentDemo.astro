@@ -46,11 +46,11 @@ const t = {
     : 'This question falls outside my knowledge base. Please contact us directly.',
   tryAnother: isDE ? 'Weitere Frage stellen' : 'Ask another question',
   privacy: isDE
-    ? '🔒 Ihre Frage wird verarbeitet und danach nicht gespeichert.'
-    : '🔒 Your question is processed and not stored afterward.',
+    ? 'Ihre Frage geht an meine n8n-Instanz und an den KI-Anbieter Kimi (Moonshot AI). n8n bewahrt jeden Lauf bis zu 14 Tage auf. Bitte geben Sie nichts Vertrauliches ein.'
+    : 'Your question goes to my n8n instance and to the AI model provider Kimi (Moonshot AI). n8n keeps each run for up to 14 days. Please do not enter anything confidential.',
   selfHosted: isDE
-    ? '⚙️ Kein Mock-up: Ihre Frage läuft durch selbst gehostetes n8n auf Infrastruktur in der EU, die ich selbst betreibe, nicht durch einen gemieteten Cloud-Dienst.'
-    : '⚙️ Not a mock-up: your question runs through self-hosted n8n on infrastructure I host and control in the EU, not a rented cloud service.',
+    ? 'Kein Mock-up: Ihre Frage läuft durch n8n auf einem gemieteten Server, den ich selbst betreibe.'
+    : 'Not a mock-up: your question runs through n8n on a server I rent and run myself.',
   errorGeneric: isDE ? 'Verarbeitung fehlgeschlagen. Bitte erneut versuchen.' : 'Processing failed. Please try again.',
   rateLimited: isDE
     ? 'Tageslimit der Live-Demo erreicht. Bitte morgen wieder versuchen, oder direkt Kontakt aufnehmen.'
