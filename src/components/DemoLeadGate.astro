@@ -48,9 +48,6 @@ const t = {
   confirmBody: isDE
     ? "Bitte bestätigen Sie Ihre Anmeldung in der E-Mail, die wir Ihnen gesendet haben. Ihren Download starten Sie direkt hier:"
     : "Please confirm your subscription in the email we just sent you. Start your download right here:",
-  alreadyBody: isDE
-    ? "Sie sind bereits angemeldet. Ihr Download:"
-    : "You are already subscribed. Your download:",
   download: isDE ? "Jetzt herunterladen" : "Download now",
   invalidEmail: isDE
     ? "Bitte geben Sie eine gültige E-Mail-Adresse ein."
@@ -146,6 +143,8 @@ const t = {
   </div>
 </div>
 
+<script is:inline src="/scripts/listmonk-altcha.js"></script>
+
 <script define:vars={{ id, t, LISTMONK_URL, LIST_UUID }}>
   // Shared gate registry so demo scripts (isolated define:vars scopes) can arm
   // the download without importing anything.
@@ -171,6 +170,13 @@ const t = {
     const downloadBtn = document.getElementById(`${id}-gate-download`);
 
     const loadedAt = Date.now();
+
+    // Altcha proof of work (public/scripts/listmonk-altcha.js): start solving
+    // when the email field gets focus, take the answer on submit.
+    let altchaHandle = null;
+    emailInput.addEventListener("focus", () => {
+      if (!altchaHandle) altchaHandle = listmonkAltchaStart(LISTMONK_URL);
+    });
 
     function showError(msg) {
       errorEl.textContent = msg;
@@ -220,21 +226,14 @@ const t = {
       }
 
       setLoading(true);
-      fetch(`${LISTMONK_URL}/api/public/subscription`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, list_uuids: [LIST_UUID] }),
-      })
-        .then((res) => {
-          if (res.ok) return { ok: true };
-          return res.json().then((d) => ({ ok: false, error: d.message || "" }));
-        })
-        .then((data) => {
+      const handle = altchaHandle;
+      altchaHandle = null;
+      listmonkAltchaTake(LISTMONK_URL, handle)
+        .then((answer) => listmonkSubscribe(LISTMONK_URL, email, [LIST_UUID], answer))
+        .then((status) => {
           setLoading(false);
-          if (data.ok) {
+          if (status === 200) {
             reveal(t.confirmBody);
-          } else if (data.error && data.error.includes("already")) {
-            reveal(t.alreadyBody);
           } else {
             showError(t.error);
           }
