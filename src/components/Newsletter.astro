@@ -15,6 +15,8 @@ const LISTMONK_URL = "https://newsletter.funnel.leinss.xyz"
 const LIST_UUID = "56525a08-c916-4c7c-ae2c-36481da13071"
 ---
 
+<script is:inline src="/scripts/listmonk-altcha.js"></script>
+
 <section id="newsletter" class="section relative overflow-hidden bg-linear-to-b from-primary-100 to-white dark:from-primary-950 dark:to-secondary-950">
   <div class="absolute inset-0 z-0 opacity-30">
     <div class="absolute inset-0 bg-grid-pattern"></div>
@@ -69,29 +71,18 @@ const LIST_UUID = "56525a08-c916-4c7c-ae2c-36481da13071"
           loading = true;
           message = '';
 
-          fetch('${LISTMONK_URL}/api/public/subscription', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              email: email,
-              list_uuids: ['${LIST_UUID}']
-            })
-          })
-          .then(res => {
-            if (res.ok) {
-              return { success: true };
-            }
-            return res.json().then(data => ({ success: false, error: data.message || 'Unknown error' }));
-          })
-          .then(data => {
+          // Altcha proof of work (public/scripts/listmonk-altcha.js): the
+          // answer started solving when the email field got focus.
+          const altchaHandle = $root._altcha;
+          $root._altcha = null;
+          listmonkAltchaTake('${LISTMONK_URL}', altchaHandle)
+          .then(answer => listmonkSubscribe('${LISTMONK_URL}', email, ['${LIST_UUID}'], answer))
+          .then(status => {
             loading = false;
             submitted = true;
-            success = data.success;
-            if (data.success) {
+            success = status === 200;
+            if (success) {
               message = '${lang === "de" ? "Vielen Dank! Bitte bestätigen Sie Ihre Anmeldung in der E-Mail, die wir Ihnen gesendet haben." : "Thank you! Please confirm your subscription in the email we sent you."}';
-            } else if (data.error && data.error.includes('already')) {
-              success = true;
-              message = '${lang === "de" ? "Diese E-Mail-Adresse ist bereits angemeldet." : "This email is already subscribed."}';
             } else {
               message = '${lang === "de" ? "Ein Fehler ist aufgetreten. Bitte versuchen Sie es später erneut." : "An error occurred. Please try again later."}';
             }
@@ -123,6 +114,7 @@ const LIST_UUID = "56525a08-c916-4c7c-ae2c-36481da13071"
                 type="email"
                 id="newsletter-email"
                 x-model="email"
+                @focus={`if (!$root._altcha) $root._altcha = listmonkAltchaStart('${LISTMONK_URL}')`}
                 placeholder={t.newsletter.placeholder}
                 class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-secondary-600 bg-white dark:bg-secondary-800 text-secondary-900 dark:text-white placeholder-gray-400 dark:placeholder-secondary-500 focus:outline-hidden focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 transition-all"
                 :disabled="loading"
